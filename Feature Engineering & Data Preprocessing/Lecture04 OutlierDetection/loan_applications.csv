@@ -1,0 +1,1001 @@
+applicant_id,age,gender,city,education,employment_type,years_experience,annual_income,credit_score,existing_loans,loan_amount,loan_status
+APP2001,58,Male,Bengaluru,Graduate,Salaried,36,968000,665,0,1840000,Approved
+APP2002,46,Female,Pune,Post Graduate,Business,22,1044000,765,1,1550000,Rejected
+APP2003,48,Female,Delhi,Graduate,Business,25,869000,774,0,1270000,Approved
+APP2004,56,Male,Delhi,Graduate,Business,32,662000,745,0,1060000,Approved
+APP2005,44,Female,Mumbai,Graduate,Salaried,19,667000,639,1,800000,Rejected
+APP2006,52,Male,Mumbai,Post Graduate,Self-Employed,28,1195000,853,0,2380000,Approved
+APP2007,54,Male,Pune,PhD,Self-Employed,31,1541000,632,2,2060000,Rejected
+APP2008,30,Male,Chandigarh,High School,Salaried,7,101000,698,0,150000,Approved
+APP2009,23,Male,Pune,High School,Business,1,212000,615,0,180000,Rejected
+APP2010,33,Male,Delhi,PhD,Salaried,8,502000,781,1,1230000,Approved
+APP2011,32,Female,Mumbai,Post Graduate,Self-Employed,8,501000,729,3,330000,Approved
+APP2012,55,Female,Hyderabad,Graduate,Salaried,31,785000,756,0,1520000,Rejected
+APP2013,57,Male,Chandigarh,Post Graduate,Salaried,34,1406000,708,0,2560000,Approved
+APP2014,21,Female,Bengaluru,Graduate,Salaried,0,473000,698,0,560000,Rejected
+APP2015,40,Female,Mumbai,Post Graduate,Business,16,622000,713,1,1530000,Rejected
+APP2016,53,Male,Mumbai,Graduate,Salaried,30,722000,589,3,410000,Rejected
+APP2017,26,Male,Bengaluru,Graduate,Business,1,763000,762,0,800000,Approved
+APP2018,52,Female,Hyderabad,Post Graduate,Salaried,30,697000,757,0,820000,Approved
+APP2019,25,Male,Mumbai,Graduate,Salaried,3,446000,679,0,800000,Approved
+APP2020,39,Female,Delhi,Post Graduate,Salaried,16,1225000,702,0,2060000,Approved
+APP2021,53,Male,Delhi,Graduate,Business,29,803000,720,1,1540000,Approved
+APP2022,33,Female,Delhi,Post Graduate,Salaried,10,253000,797,1,560000,Approved
+APP2023,34,Male,Hyderabad,Post Graduate,Business,11,681000,728,1,370000,Rejected
+APP2024,32,Male,Bengaluru,Graduate,Salaried,10,394000,705,0,640000,Rejected
+APP2025,49,Male,Chandigarh,PhD,Business,27,993000,672,0,1290000,Rejected
+APP2026,31,Female,Delhi,Graduate,Self-Employed,6,642000,612,3,1210000,Rejected
+APP2027,60,Male,Mumbai,Post Graduate,Salaried,37,1254000,667,0,1950000,Rejected
+APP2028,38,Female,Hyderabad,High School,Salaried,15,371000,707,0,440000,Approved
+APP2029,40,Male,Pune,High School,Salaried,18,630000,687,0,320000,Rejected
+APP2030,41,Male,Delhi,Post Graduate,Salaried,17,797000,707,2,890000,Rejected
+APP2031,44,Male,Mumbai,PhD,Salaried,20,929000,747,1,1290000,Rejected
+APP2032,43,Male,Bengaluru,Graduate,Self-Employed,21,662000,729,1,780000,Rejected
+APP2033,41,Male,Pune,Post Graduate,Salaried,17,741000,719,1,930000,Approved
+APP2034,60,Female,Mumbai,High School,Salaried,36,572000,742,2,1030000,Approved
+APP2035,53,Female,Delhi,Post Graduate,Salaried,29,725000,714,1,850000,Rejected
+APP2036,52,Male,Chandigarh,Post Graduate,Business,28,861000,701,0,1900000,Approved
+APP2037,49,Male,Bengaluru,Graduate,Salaried,26,447000,731,0,550000,Approved
+APP2038,45,Male,Pune,Graduate,Salaried,23,370000,599,0,510000,Rejected
+APP2039,34,Female,Bengaluru,Post Graduate,Salaried,12,1009000,778,0,1380000,Approved
+APP2040,60,Male,Delhi,Graduate,Salaried,35,725000,625,2,1670000,Rejected
+APP2041,39,Female,Delhi,Post Graduate,Salaried,17,663000,753,1,1130000,Approved
+APP2042,29,Female,Delhi,Post Graduate,Salaried,7,509000,704,0,1240000,Approved
+APP2043,54,Female,Delhi,Graduate,Salaried,32,754000,769,1,380000,Approved
+APP2044,27,Female,Delhi,Graduate,Salaried,4,407000,705,1,980000,Rejected
+APP2045,55,Female,Mumbai,High School,Self-Employed,31,602000,646,1,540000,Rejected
+APP2046,45,Male,Mumbai,High School,Salaried,21,341000,767,3,780000,Rejected
+APP2047,25,Male,Mumbai,Post Graduate,Salaried,1,683000,714,0,400000,Approved
+APP2048,22,Male,Hyderabad,Graduate,Salaried,0,280000,710,1,620000,Approved
+APP2049,38,Male,Delhi,High School,Salaried,14,610000,708,1,1080000,Rejected
+APP2050,22,Male,Delhi,Graduate,Self-Employed,0,172000,763,3,320000,Approved
+APP2051,26,Male,Hyderabad,Graduate,Salaried,4,264000,752,0,340000,Approved
+APP2052,41,Female,Bengaluru,Graduate,Salaried,19,835000,717,1,1070000,Approved
+APP2053,59,Male,Mumbai,Post Graduate,Salaried,36,958000,610,0,780000,Rejected
+APP2054,39,Male,Mumbai,Post Graduate,Salaried,16,501000,679,1,390000,Approved
+APP2055,53,Male,Bengaluru,PhD,Self-Employed,28,1234000,709,3,2160000,Rejected
+APP2056,57,Male,Delhi,Post Graduate,Salaried,33,626000,811,1,740000,Approved
+APP2057,53,Female,Hyderabad,Graduate,Salaried,28,706000,726,0,390000,Approved
+APP2058,46,Male,Hyderabad,High School,Salaried,21,194000,698,3,160000,Rejected
+APP2059,38,Male,Mumbai,PhD,Self-Employed,16,681000,775,1,570000,Approved
+APP2060,41,Male,Delhi,Graduate,Salaried,16,405000,696,1,360000,Rejected
+APP2061,31,Male,Hyderabad,Graduate,Self-Employed,6,523000,702,3,740000,Rejected
+APP2062,40,Male,Mumbai,Graduate,Business,17,762000,713,1,1770000,Rejected
+APP2063,36,Male,Bengaluru,Post Graduate,Salaried,13,435000,613,0,720000,Rejected
+APP2064,30,Male,Hyderabad,Graduate,Salaried,6,803000,761,0,1590000,Approved
+APP2065,60,Male,Hyderabad,Graduate,Self-Employed,37,658000,729,1,470000,Approved
+APP2066,21,Female,Hyderabad,Graduate,Salaried,0,162000,686,0,310000,Approved
+APP2067,24,Male,Bengaluru,Post Graduate,Salaried,0,178000,635,0,400000,Rejected
+APP2068,28,Female,Hyderabad,Graduate,Salaried,4,747000,716,0,1860000,Rejected
+APP2069,59,Male,Bengaluru,Graduate,Self-Employed,35,771000,787,0,1480000,Approved
+APP2070,48,Male,Mumbai,Graduate,Business,26,505000,665,0,870000,Approved
+APP2071,56,Female,Bengaluru,High School,Business,34,465000,640,0,1130000,Rejected
+APP2072,29,Male,Mumbai,Post Graduate,Salaried,4,325000,729,1,250000,Approved
+APP2073,49,Female,Pune,Post Graduate,Salaried,25,1371000,608,0,2860000,Rejected
+APP2074,35,Female,Hyderabad,Post Graduate,Business,11,567000,570,0,1100000,Rejected
+APP2075,40,Female,Delhi,PhD,Self-Employed,17,1707000,677,1,3330000,Rejected
+APP2076,21,Male,Delhi,Graduate,Business,0,341000,662,1,410000,Rejected
+APP2077,45,Female,Mumbai,High School,Self-Employed,22,188000,687,2,120000,Rejected
+APP2078,54,Female,Bengaluru,Graduate,Self-Employed,31,1025000,670,0,800000,Approved
+APP2079,47,Female,Chandigarh,Graduate,Self-Employed,25,553000,723,1,1030000,Rejected
+APP2080,27,Male,Chandigarh,Graduate,Salaried,4,367000,690,0,410000,Approved
+APP2081,42,Female,Chandigarh,Graduate,Salaried,18,1028000,667,1,2470000,Rejected
+APP2082,31,Female,Pune,Graduate,Salaried,6,380000,676,0,280000,Approved
+APP2083,59,Male,Pune,Post Graduate,Business,34,1549000,741,1,3300000,Approved
+APP2084,56,Male,Mumbai,Post Graduate,Business,33,950000,761,1,1380000,Approved
+APP2085,28,Male,Mumbai,Graduate,Self-Employed,3,292000,758,2,320000,Rejected
+APP2086,41,Female,Delhi,Post Graduate,Salaried,17,820000,745,1,830000,Approved
+APP2087,58,Female,Hyderabad,Post Graduate,Salaried,33,748000,506,0,900000,Rejected
+APP2088,54,Female,Mumbai,Post Graduate,Salaried,29,1424000,643,2,1760000,Rejected
+APP2089,49,Female,Delhi,Graduate,Salaried,24,920000,685,0,880000,Rejected
+APP2090,46,Female,Mumbai,Post Graduate,Salaried,23,783000,716,1,730000,Approved
+APP2091,22,Female,Mumbai,Graduate,Salaried,0,472000,606,1,1150000,Rejected
+APP2092,50,Female,Pune,High School,Self-Employed,25,644000,789,0,860000,Rejected
+APP2093,39,Female,Delhi,Graduate,Self-Employed,14,450000,722,1,790000,Approved
+APP2094,24,Female,Delhi,Post Graduate,Salaried,1,673000,666,0,1280000,Approved
+APP2095,30,Male,Hyderabad,Graduate,Salaried,7,394000,713,0,460000,Approved
+APP2096,42,Male,Hyderabad,Graduate,Salaried,20,734000,683,0,1740000,Rejected
+APP2097,50,Male,Bengaluru,Graduate,Salaried,26,448000,658,1,490000,Rejected
+APP2098,41,Female,Bengaluru,High School,Self-Employed,19,469000,734,1,410000,Rejected
+APP2099,45,Female,Delhi,High School,Salaried,20,544000,676,0,320000,Rejected
+APP2100,55,Male,Hyderabad,High School,Business,31,428000,619,1,440000,Rejected
+APP2101,48,Female,Pune,Post Graduate,Salaried,25,676000,666,3,420000,Approved
+APP2102,35,Female,Bengaluru,Graduate,Salaried,12,389000,697,3,680000,Rejected
+APP2103,46,Male,Delhi,Graduate,Self-Employed,21,786000,639,1,1300000,Rejected
+APP2104,44,Male,Delhi,PhD,Self-Employed,19,654000,779,0,360000,Approved
+APP2105,25,Male,Mumbai,Graduate,Business,0,441000,638,1,1060000,Rejected
+APP2106,23,Male,Mumbai,Post Graduate,Salaried,0,849000,809,2,1660000,Approved
+APP2107,47,Male,Delhi,Post Graduate,Salaried,22,863000,757,2,1380000,Approved
+APP2108,36,Male,Mumbai,PhD,Salaried,12,393000,647,3,940000,Approved
+APP2109,44,Female,Mumbai,High School,Business,19,475000,712,0,740000,Rejected
+APP2110,33,Male,Mumbai,Graduate,Self-Employed,10,700000,775,0,600000,Approved
+APP2111,30,Female,Mumbai,PhD,Self-Employed,6,585000,692,0,1200000,Approved
+APP2112,27,Female,Mumbai,Graduate,Salaried,3,617000,632,2,1490000,Approved
+APP2113,36,Female,Mumbai,PhD,Business,14,1002000,711,3,620000,Approved
+APP2114,53,Male,Bengaluru,High School,Salaried,29,666000,823,1,1000000,Approved
+APP2115,37,Male,Bengaluru,High School,Salaried,15,373000,614,0,360000,Approved
+APP2116,36,Female,Delhi,Post Graduate,Self-Employed,13,501000,737,1,1160000,Rejected
+APP2117,44,Male,Hyderabad,Graduate,Self-Employed,21,531000,704,0,370000,Rejected
+APP2118,60,Male,Bengaluru,Graduate,Self-Employed,37,858000,697,1,1810000,Rejected
+APP2119,36,Female,Mumbai,PhD,Salaried,12,924000,681,0,840000,Approved
+APP2120,44,Female,Pune,Graduate,Salaried,19,667000,685,0,1190000,Rejected
+APP2121,38,Male,Pune,PhD,Business,16,726000,766,0,1370000,Approved
+APP2122,45,Male,Hyderabad,Graduate,Salaried,20,591000,740,0,1190000,Approved
+APP2123,38,Female,Hyderabad,Graduate,Salaried,15,603000,644,0,370000,Rejected
+APP2124,46,Male,Pune,Graduate,Salaried,23,321000,798,3,470000,Approved
+APP2125,42,Female,Pune,Graduate,Self-Employed,18,406000,626,1,310000,Rejected
+APP2126,48,Male,Delhi,Graduate,Self-Employed,26,478000,744,0,360000,Approved
+APP2127,59,Female,Pune,Post Graduate,Salaried,34,901000,715,3,740000,Rejected
+APP2128,27,Male,Mumbai,High School,Salaried,2,279000,776,0,220000,Approved
+APP2129,43,Male,Mumbai,High School,Self-Employed,21,427000,726,0,1010000,Approved
+APP2130,38,Male,Delhi,High School,Business,15,292000,768,2,470000,Rejected
+APP2131,35,Male,Mumbai,Graduate,Salaried,13,647000,703,3,650000,Rejected
+APP2132,30,Female,Delhi,Post Graduate,Self-Employed,5,578000,763,2,850000,Rejected
+APP2133,23,Male,Bengaluru,Graduate,Business,0,193000,725,0,120000,Rejected
+APP2134,37,Male,Pune,Graduate,Self-Employed,12,487000,833,1,450000,Approved
+APP2135,54,Female,Pune,Graduate,Salaried,30,458000,663,0,800000,Rejected
+APP2136,24,Female,Delhi,High School,Salaried,1,602000,776,0,1140000,Approved
+APP2137,37,Male,Bengaluru,Graduate,Self-Employed,15,431000,732,2,750000,Rejected
+APP2138,59,Female,Hyderabad,PhD,Self-Employed,34,1042000,715,0,2570000,Approved
+APP2139,59,Male,Delhi,Graduate,Business,37,868000,670,0,2130000,Rejected
+APP2140,29,Female,Delhi,PhD,Salaried,5,595000,731,0,1290000,Rejected
+APP2141,21,Male,Mumbai,Graduate,Salaried,0,363000,616,1,520000,Approved
+APP2142,47,Female,Bengaluru,Graduate,Self-Employed,23,1146000,622,1,2310000,Rejected
+APP2143,21,Female,Delhi,High School,Self-Employed,0,327000,747,0,330000,Approved
+APP2144,33,Female,Bengaluru,Graduate,Salaried,8,619000,611,0,1380000,Rejected
+APP2145,40,Male,Mumbai,Graduate,Self-Employed,18,868000,791,3,860000,Approved
+APP2146,55,Female,Bengaluru,Graduate,Salaried,31,498000,688,0,1240000,Rejected
+APP2147,24,Female,Bengaluru,Graduate,Business,0,731000,719,0,390000,Approved
+APP2148,47,Male,Pune,Graduate,Salaried,22,795000,709,1,1660000,Rejected
+APP2149,42,Male,Mumbai,Graduate,Salaried,17,793000,730,0,1190000,Approved
+APP2150,26,Female,Pune,High School,Self-Employed,3,226000,688,1,480000,Rejected
+APP2151,54,Female,Pune,Graduate,Salaried,32,1043000,682,0,1610000,Approved
+APP2152,54,Male,Pune,PhD,Salaried,31,1348000,697,0,2920000,Approved
+APP2153,40,Female,Delhi,High School,Salaried,17,350000,767,1,670000,Rejected
+APP2154,58,Male,Chandigarh,Post Graduate,Salaried,34,2442000,773,1,4340000,Approved
+APP2155,45,Male,Bengaluru,Graduate,Salaried,21,741000,781,0,1780000,Approved
+APP2156,57,Female,Mumbai,Post Graduate,Salaried,34,890000,726,0,650000,Rejected
+APP2157,59,Male,Mumbai,Graduate,Salaried,37,908000,692,3,2140000,Rejected
+APP2158,43,Male,Bengaluru,Graduate,Salaried,19,814000,604,0,1260000,Rejected
+APP2159,32,Male,Bengaluru,Graduate,Self-Employed,9,713000,743,0,1370000,Rejected
+APP2160,26,Male,Mumbai,Post Graduate,Business,2,612000,755,0,1120000,Approved
+APP2161,43,Male,Mumbai,Graduate,Salaried,18,900000,680,0,1160000,Approved
+APP2162,28,Male,Mumbai,High School,Salaried,4,588000,753,0,910000,Approved
+APP2163,51,Male,Pune,High School,Business,27,330000,782,2,810000,Rejected
+APP2164,58,Male,Mumbai,Post Graduate,Salaried,33,790000,710,0,1170000,Approved
+APP2165,30,Male,Delhi,Graduate,Salaried,5,285000,768,2,660000,Approved
+APP2166,43,Male,Mumbai,High School,Salaried,19,472000,723,1,240000,Approved
+APP2167,22,Female,Delhi,Graduate,Self-Employed,0,663000,600,0,1090000,Rejected
+APP2168,28,Female,Delhi,Post Graduate,Salaried,3,644000,676,0,1210000,Rejected
+APP2169,36,Male,Chandigarh,Graduate,Salaried,13,326000,680,1,420000,Rejected
+APP2170,56,Female,Mumbai,High School,Self-Employed,31,526000,736,1,350000,Approved
+APP2171,59,Male,Bengaluru,Graduate,Salaried,34,1188000,653,0,2480000,Rejected
+APP2172,46,Male,Mumbai,Graduate,Salaried,21,478000,678,0,960000,Rejected
+APP2173,44,Male,Delhi,High School,Salaried,19,437000,647,2,550000,Approved
+APP2174,43,Female,Hyderabad,PhD,Salaried,21,1037000,702,1,720000,Approved
+APP2175,23,Male,Chandigarh,Graduate,Salaried,0,180000,709,1,390000,Approved
+APP2176,36,Female,Delhi,High School,Self-Employed,14,556000,763,2,1140000,Approved
+APP2177,60,Male,Mumbai,Post Graduate,Salaried,36,1175000,752,0,2550000,Approved
+APP2178,37,Female,Mumbai,PhD,Salaried,13,966000,714,0,2060000,Approved
+APP2179,29,Female,Delhi,Post Graduate,Self-Employed,4,343000,719,2,350000,Approved
+APP2180,30,Female,Pune,Graduate,Self-Employed,7,320000,711,0,560000,Approved
+APP2181,49,Male,Pune,High School,Self-Employed,27,426000,711,0,610000,Rejected
+APP2182,22,Male,Pune,Graduate,Salaried,0,412000,797,2,530000,Approved
+APP2183,59,Male,Pune,Graduate,Business,37,865000,555,3,1140000,Rejected
+APP2184,56,Female,Delhi,Post Graduate,Salaried,33,1010000,694,2,1860000,Approved
+APP2185,43,Male,Delhi,PhD,Self-Employed,18,1760000,723,1,4390000,Approved
+APP2186,39,Male,Bengaluru,Post Graduate,Salaried,15,1088000,772,0,1570000,Rejected
+APP2187,51,Female,Pune,Graduate,Salaried,29,529000,639,1,650000,Rejected
+APP2188,42,Male,Mumbai,Graduate,Self-Employed,20,445000,725,0,780000,Approved
+APP2189,40,Male,Mumbai,High School,Self-Employed,16,844000,756,0,1480000,Approved
+APP2190,33,Female,Hyderabad,Graduate,Business,9,400000,678,0,530000,Approved
+APP2191,38,Male,Delhi,High School,Business,13,691000,590,1,1240000,Rejected
+APP2192,51,Male,Mumbai,High School,Salaried,26,1004000,683,3,1820000,Rejected
+APP2193,23,Male,Mumbai,High School,Salaried,1,246000,633,1,490000,Rejected
+APP2194,22,Male,Chandigarh,Graduate,Self-Employed,0,334000,744,0,280000,Approved
+APP2195,49,Male,Delhi,Graduate,Salaried,25,667000,654,1,1200000,Rejected
+APP2196,35,Male,Delhi,Post Graduate,Salaried,12,428000,811,0,570000,Approved
+APP2197,53,Female,Mumbai,High School,Business,30,391000,713,2,880000,Rejected
+APP2198,22,Female,Bengaluru,High School,Salaried,0,255000,656,1,440000,Rejected
+APP2199,57,Female,Delhi,Post Graduate,Salaried,34,1379000,674,0,2930000,Approved
+APP2200,25,Male,Hyderabad,Post Graduate,Salaried,1,397000,639,0,840000,Approved
+APP2201,37,Female,Delhi,Post Graduate,Salaried,14,582000,728,0,540000,Approved
+APP2202,59,Female,Pune,Post Graduate,Salaried,36,851000,794,0,560000,Approved
+APP2203,25,Female,Delhi,Post Graduate,Salaried,1,275000,692,0,560000,Approved
+APP2204,47,Female,Hyderabad,Graduate,Self-Employed,24,1144000,760,1,700000,Approved
+APP2205,50,Male,Delhi,Post Graduate,Salaried,27,329000,648,1,790000,Rejected
+APP2206,38,Male,Pune,High School,Salaried,13,306000,723,2,580000,Rejected
+APP2207,24,Female,Hyderabad,Graduate,Salaried,2,487000,843,2,660000,Approved
+APP2208,41,Male,Mumbai,Post Graduate,Salaried,16,378000,620,1,700000,Rejected
+APP2209,38,Male,Delhi,High School,Business,14,518000,779,0,400000,Approved
+APP2210,55,Female,Bengaluru,Graduate,Salaried,32,1243000,775,0,2210000,Approved
+APP2211,48,Female,Bengaluru,Graduate,Business,23,438000,592,1,1030000,Rejected
+APP2212,34,Male,Bengaluru,Graduate,Salaried,10,505000,619,0,250000,Approved
+APP2213,23,Male,Pune,Post Graduate,Self-Employed,1,304000,646,0,720000,Rejected
+APP2214,44,Female,Bengaluru,Post Graduate,Self-Employed,19,863000,763,1,970000,Approved
+APP2215,32,Male,Bengaluru,Graduate,Salaried,9,470000,679,0,610000,Rejected
+APP2216,48,Male,Bengaluru,Graduate,Salaried,25,704000,695,2,1670000,Approved
+APP2217,55,Male,Mumbai,Post Graduate,Salaried,32,1621000,747,1,3390000,Approved
+APP2218,35,Male,Mumbai,Post Graduate,Salaried,10,698000,712,1,890000,Approved
+APP2219,57,Female,Delhi,Graduate,Salaried,34,1348000,718,3,3310000,Rejected
+APP2220,41,Male,Mumbai,Post Graduate,Salaried,16,850000,685,0,480000,Approved
+APP2221,42,Male,Mumbai,Post Graduate,Salaried,17,417000,772,0,760000,Approved
+APP2222,51,Female,Mumbai,PhD,Salaried,26,1137000,658,1,1730000,Approved
+APP2223,52,Female,Pune,Post Graduate,Salaried,27,1022000,805,3,2320000,Approved
+APP2224,57,Male,Delhi,Post Graduate,Salaried,35,562000,684,0,300000,Approved
+APP2225,60,Male,Delhi,Graduate,Salaried,38,1465000,657,1,1670000,Approved
+APP2226,27,Male,Bengaluru,Post Graduate,Self-Employed,2,498000,743,2,730000,Approved
+APP2227,37,Female,Mumbai,Post Graduate,Salaried,14,732000,732,0,470000,Approved
+APP2228,58,Female,Mumbai,High School,Business,33,432000,586,1,770000,Rejected
+APP2229,33,Male,Mumbai,Graduate,Salaried,11,488000,718,1,1070000,Approved
+APP2230,21,Male,Bengaluru,Graduate,Business,0,420000,624,0,970000,Rejected
+APP2231,44,Male,Pune,High School,Salaried,21,416000,655,1,330000,Rejected
+APP2232,51,Male,Chandigarh,Post Graduate,Salaried,27,868000,752,3,1310000,Rejected
+APP2233,50,Female,Hyderabad,Post Graduate,Salaried,28,368000,653,1,910000,Rejected
+APP2234,53,Male,Mumbai,PhD,Business,31,1972000,726,1,1270000,Approved
+APP2235,46,Male,Mumbai,Graduate,Salaried,22,387000,682,1,740000,Rejected
+APP2236,26,Male,Mumbai,Graduate,Self-Employed,2,163000,820,0,170000,Approved
+APP2237,54,Male,Delhi,Post Graduate,Self-Employed,31,625000,699,2,1450000,Rejected
+APP2238,37,Female,Chandigarh,Graduate,Salaried,13,355000,634,0,610000,Rejected
+APP2239,54,Male,Delhi,Post Graduate,Salaried,32,1166000,638,3,2670000,Rejected
+APP2240,53,Male,Delhi,Graduate,Salaried,29,489000,650,3,290000,Rejected
+APP2241,59,Male,Pune,Graduate,Salaried,37,941000,712,2,1610000,Rejected
+APP2242,21,Female,Bengaluru,Graduate,Self-Employed,0,254000,704,2,340000,Rejected
+APP2243,55,Female,Mumbai,Graduate,Salaried,30,1741000,762,1,1250000,Rejected
+APP2244,46,Male,Chandigarh,Graduate,Business,23,768000,714,0,1010000,Rejected
+APP2245,40,Female,Mumbai,High School,Salaried,17,950000,712,1,1880000,Rejected
+APP2246,52,Male,Bengaluru,Post Graduate,Salaried,30,598000,724,1,1000000,Approved
+APP2247,59,Female,Delhi,PhD,Self-Employed,34,1592000,696,0,2690000,Approved
+APP2248,41,Male,Hyderabad,High School,Salaried,16,290000,722,1,310000,Rejected
+APP2249,24,Female,Delhi,High School,Self-Employed,1,385000,751,0,580000,Approved
+APP2250,50,Male,Mumbai,High School,Salaried,28,725000,751,1,1010000,Approved
+APP2251,30,Male,Hyderabad,PhD,Salaried,7,356000,671,0,830000,Approved
+APP2252,30,Female,Chandigarh,High School,Salaried,8,226000,598,0,510000,Rejected
+APP2253,28,Male,Hyderabad,Post Graduate,Salaried,3,311000,655,2,430000,Approved
+APP2254,28,Male,Hyderabad,Graduate,Business,6,233000,721,1,350000,Rejected
+APP2255,57,Male,Delhi,High School,Salaried,32,451000,555,0,490000,Rejected
+APP2256,35,Male,Delhi,Graduate,Salaried,10,316000,675,1,520000,Approved
+APP2257,25,Male,Mumbai,Post Graduate,Self-Employed,1,266000,731,2,200000,Approved
+APP2258,28,Male,Delhi,High School,Business,5,346000,670,1,840000,Rejected
+APP2259,36,Male,Chandigarh,Post Graduate,Salaried,14,784000,637,1,1040000,Rejected
+APP2260,34,Male,Delhi,Graduate,Business,9,268000,809,0,140000,Approved
+APP2261,33,Male,Mumbai,Graduate,Salaried,9,363000,787,1,400000,Rejected
+APP2262,58,Female,Delhi,Graduate,Self-Employed,34,788000,688,0,1890000,Approved
+APP2263,55,Male,Delhi,Post Graduate,Salaried,33,872000,783,2,980000,Approved
+APP2264,43,Male,Bengaluru,Graduate,Salaried,18,417000,782,1,530000,Approved
+APP2265,60,Male,Delhi,Graduate,Salaried,38,1185000,636,0,2900000,Rejected
+APP2266,34,Female,Hyderabad,Graduate,Self-Employed,9,635000,864,2,1310000,Approved
+APP2267,26,Male,Pune,Graduate,Salaried,3,521000,647,1,640000,Rejected
+APP2268,31,Male,Mumbai,Post Graduate,Self-Employed,6,486000,688,0,400000,Approved
+APP2269,24,Female,Hyderabad,Graduate,Business,1,840000,638,0,1080000,Rejected
+APP2270,59,Male,Hyderabad,Post Graduate,Salaried,36,2049000,708,0,2550000,Approved
+APP2271,29,Female,Mumbai,Graduate,Salaried,5,353000,625,1,810000,Rejected
+APP2272,38,Female,Hyderabad,Graduate,Self-Employed,15,492000,703,0,780000,Approved
+APP2273,29,Male,Chandigarh,Graduate,Salaried,6,681000,768,0,1600000,Approved
+APP2274,60,Female,Bengaluru,Post Graduate,Salaried,36,742000,716,1,1830000,Approved
+APP2275,27,Male,Mumbai,Graduate,Salaried,4,475000,687,0,1060000,Rejected
+APP2276,41,Male,Hyderabad,Post Graduate,Self-Employed,17,685000,796,0,900000,Approved
+APP2277,59,Male,Chandigarh,High School,Business,35,486000,650,0,620000,Rejected
+APP2278,41,Female,Mumbai,Graduate,Business,16,481000,761,0,770000,Rejected
+APP2279,56,Female,Delhi,Post Graduate,Self-Employed,32,499000,685,1,930000,Approved
+APP2280,56,Male,Hyderabad,Graduate,Salaried,31,591000,716,0,1300000,Approved
+APP2281,51,Female,Pune,Post Graduate,Business,28,385000,705,3,820000,Rejected
+APP2282,50,Male,Delhi,PhD,Self-Employed,27,2597000,711,0,2920000,Rejected
+APP2283,44,Male,Bengaluru,Graduate,Salaried,19,1029000,700,0,2030000,Approved
+APP2284,44,Female,Mumbai,High School,Business,22,790000,656,0,990000,Rejected
+APP2285,54,Female,Chandigarh,Post Graduate,Salaried,30,1009000,669,2,2070000,Rejected
+APP2286,38,Male,Mumbai,Post Graduate,Self-Employed,14,937000,729,1,490000,Approved
+APP2287,58,Female,Delhi,Graduate,Self-Employed,33,1275000,696,0,2800000,Approved
+APP2288,56,Male,Delhi,Post Graduate,Business,32,1402000,633,0,2660000,Rejected
+APP2289,35,Male,Mumbai,Graduate,Self-Employed,11,682000,661,0,540000,Approved
+APP2290,37,Male,Chandigarh,High School,Business,14,281000,661,1,280000,Rejected
+APP2291,49,Female,Delhi,High School,Salaried,25,612000,699,1,690000,Rejected
+APP2292,57,Male,Mumbai,Graduate,Salaried,35,646000,713,1,990000,Rejected
+APP2293,24,Female,Chandigarh,Graduate,Salaried,1,236000,708,1,550000,Rejected
+APP2294,23,Female,Delhi,Post Graduate,Salaried,1,299000,663,1,730000,Rejected
+APP2295,30,Male,Mumbai,High School,Salaried,7,411000,704,1,700000,Rejected
+APP2296,38,Male,Hyderabad,High School,Salaried,16,644000,620,0,460000,Approved
+APP2297,27,Male,Delhi,Graduate,Salaried,2,224000,530,2,550000,Rejected
+APP2298,41,Male,Chandigarh,Graduate,Salaried,18,1106000,699,1,2680000,Approved
+APP2299,42,Female,Hyderabad,Graduate,Salaried,17,969000,603,1,660000,Rejected
+APP2300,59,Female,Delhi,Post Graduate,Self-Employed,37,894000,646,0,1640000,Rejected
+APP2301,50,Female,Bengaluru,Post Graduate,Salaried,27,694000,630,0,1270000,Approved
+APP2302,31,Male,Bengaluru,PhD,Business,9,680000,740,3,1240000,Rejected
+APP2303,52,Female,Pune,Post Graduate,Self-Employed,28,1264000,630,3,2470000,Rejected
+APP2304,53,Male,Mumbai,High School,Salaried,31,504000,719,1,260000,Approved
+APP2305,48,Female,Mumbai,High School,Salaried,23,316000,673,2,350000,Rejected
+APP2306,48,Female,Mumbai,Graduate,Salaried,25,736000,628,1,860000,Approved
+APP2307,33,Female,Mumbai,PhD,Salaried,11,320000,607,2,580000,Rejected
+APP2308,49,Male,Delhi,High School,Salaried,27,569000,730,1,390000,Approved
+APP2309,26,Male,Hyderabad,Graduate,Salaried,2,614000,725,0,650000,Rejected
+APP2310,46,Female,Hyderabad,Graduate,Salaried,24,708000,748,1,600000,Approved
+APP2311,57,Female,Mumbai,Graduate,Salaried,35,1091000,811,0,650000,Approved
+APP2312,59,Male,Pune,Graduate,Salaried,36,994000,718,0,1440000,Approved
+APP2313,32,Female,Bengaluru,Graduate,Business,9,603000,718,2,550000,Rejected
+APP2314,34,Male,Mumbai,Graduate,Salaried,9,477000,694,1,700000,Rejected
+APP2315,45,Male,Mumbai,High School,Salaried,20,330000,708,1,300000,Rejected
+APP2316,36,Female,Chandigarh,Graduate,Salaried,11,430000,680,1,900000,Rejected
+APP2317,50,Male,Mumbai,Graduate,Salaried,27,650000,648,3,470000,Rejected
+APP2318,29,Male,Bengaluru,Post Graduate,Salaried,6,869000,821,0,1770000,Approved
+APP2319,27,Male,Chandigarh,Graduate,Salaried,5,791000,589,1,1440000,Rejected
+APP2320,23,Male,Mumbai,PhD,Salaried,1,694000,716,0,570000,Approved
+APP2321,39,Male,Hyderabad,Graduate,Salaried,16,389000,728,0,490000,Approved
+APP2322,29,Male,Delhi,Post Graduate,Self-Employed,6,392000,710,0,500000,Rejected
+APP2323,32,Female,Pune,Graduate,Salaried,8,409000,643,1,580000,Approved
+APP2324,57,Male,Hyderabad,Post Graduate,Self-Employed,33,1659000,689,0,3070000,Approved
+APP2325,53,Female,Hyderabad,Post Graduate,Salaried,28,975000,673,1,520000,Approved
+APP2326,54,Female,Chandigarh,Graduate,Salaried,31,715000,636,0,590000,Rejected
+APP2327,44,Male,Pune,Graduate,Salaried,22,442000,698,0,840000,Approved
+APP2328,25,Male,Chandigarh,Graduate,Salaried,1,538000,676,2,370000,Rejected
+APP2329,50,Male,Mumbai,High School,Salaried,25,577000,667,0,1260000,Approved
+APP2330,45,Male,Bengaluru,Graduate,Salaried,21,575000,741,1,710000,Approved
+APP2331,57,Female,Delhi,High School,Self-Employed,33,639000,637,0,370000,Rejected
+APP2332,40,Male,Delhi,Graduate,Salaried,16,1032000,727,0,2100000,Approved
+APP2333,27,Male,Mumbai,Graduate,Salaried,2,362000,664,0,360000,Approved
+APP2334,44,Female,Pune,PhD,Salaried,19,1712000,726,2,4270000,Approved
+APP2335,39,Male,Pune,PhD,Self-Employed,17,1371000,704,0,3220000,Rejected
+APP2336,47,Male,Delhi,Graduate,Self-Employed,25,654000,715,1,1490000,Approved
+APP2337,36,Female,Chandigarh,High School,Salaried,13,562000,641,0,1270000,Rejected
+APP2338,33,Female,Mumbai,Graduate,Salaried,10,438000,654,1,280000,Approved
+APP2339,26,Male,Mumbai,Graduate,Self-Employed,1,271000,649,1,150000,Rejected
+APP2340,59,Female,Hyderabad,Graduate,Self-Employed,37,749000,710,0,980000,Approved
+APP2341,51,Male,Hyderabad,Post Graduate,Salaried,27,580000,745,2,780000,Rejected
+APP2342,39,Male,Pune,Post Graduate,Self-Employed,15,786000,764,0,1040000,Approved
+APP2343,30,Female,Mumbai,Graduate,Self-Employed,8,443000,670,0,750000,Rejected
+APP2344,46,Male,Bengaluru,Graduate,Salaried,22,752000,705,0,1560000,Approved
+APP2345,37,Male,Hyderabad,Graduate,Salaried,14,700000,603,3,1450000,Rejected
+APP2346,46,Female,Mumbai,Post Graduate,Self-Employed,23,219000,567,3,520000,Rejected
+APP2347,24,Female,Hyderabad,Post Graduate,Salaried,2,545000,648,1,1010000,Rejected
+APP2348,28,Male,Pune,PhD,Salaried,6,318000,660,0,720000,Rejected
+APP2349,50,Female,Bengaluru,PhD,Salaried,25,1063000,607,1,730000,Approved
+APP2350,23,Male,Hyderabad,Post Graduate,Business,0,324000,593,0,180000,Rejected
+APP2351,48,Female,Mumbai,High School,Salaried,24,524000,731,2,740000,Approved
+APP2352,37,Male,Pune,Graduate,Salaried,15,888000,651,0,2010000,Approved
+APP2353,21,Male,Bengaluru,Post Graduate,Salaried,0,233000,599,0,300000,Rejected
+APP2354,51,Male,Mumbai,Graduate,Business,29,755000,838,0,540000,Approved
+APP2355,48,Female,Bengaluru,Graduate,Salaried,23,594000,710,1,450000,Rejected
+APP2356,53,Male,Bengaluru,High School,Self-Employed,30,269000,680,0,260000,Rejected
+APP2357,56,Female,Bengaluru,Graduate,Salaried,34,1012000,740,0,2250000,Approved
+APP2358,50,Female,Delhi,Graduate,Salaried,25,649000,654,3,760000,Rejected
+APP2359,54,Female,Chandigarh,High School,Salaried,32,489000,794,1,1080000,Approved
+APP2360,25,Male,Chandigarh,Graduate,Self-Employed,2,289000,607,0,690000,Approved
+APP2361,57,Male,Delhi,Graduate,Salaried,35,2885000,621,2,5910000,Rejected
+APP2362,57,Female,Chandigarh,Post Graduate,Self-Employed,33,813000,691,1,1910000,Rejected
+APP2363,48,Female,Bengaluru,Graduate,Salaried,23,298000,653,3,300000,Approved
+APP2364,53,Male,Delhi,Graduate,Salaried,30,493000,783,0,440000,Approved
+APP2365,50,Male,Hyderabad,Post Graduate,Salaried,28,736000,603,0,720000,Rejected
+APP2366,56,Male,Mumbai,Graduate,Salaried,33,655000,655,1,350000,Rejected
+APP2367,56,Male,Pune,High School,Salaried,32,581000,713,1,1370000,Approved
+APP2368,41,Male,Hyderabad,Graduate,Salaried,19,369000,732,0,340000,Rejected
+APP2369,53,Male,Bengaluru,Graduate,Salaried,30,888000,758,1,1560000,Approved
+APP2370,57,Male,Delhi,High School,Salaried,35,528000,719,1,560000,Approved
+APP2371,32,Male,Hyderabad,Graduate,Self-Employed,8,256000,830,0,400000,Approved
+APP2372,22,Male,Pune,Graduate,Salaried,0,267000,670,2,370000,Rejected
+APP2373,27,Male,Chandigarh,Graduate,Salaried,5,354000,709,1,690000,Approved
+APP2374,22,Female,Mumbai,Graduate,Self-Employed,0,519000,749,1,470000,Approved
+APP2375,38,Male,Pune,Graduate,Business,14,610000,679,1,660000,Approved
+APP2376,21,Male,Hyderabad,Graduate,Salaried,0,323000,681,0,250000,Approved
+APP2377,31,Female,Mumbai,High School,Salaried,9,364000,670,1,420000,Rejected
+APP2378,31,Male,Mumbai,Graduate,Salaried,6,460000,659,0,1000000,Rejected
+APP2379,49,Male,Mumbai,Graduate,Salaried,26,1480000,630,0,3590000,Approved
+APP2380,30,Female,Delhi,Post Graduate,Self-Employed,5,401000,665,1,210000,Approved
+APP2381,58,Female,Delhi,High School,Salaried,35,772000,605,0,1690000,Rejected
+APP2382,28,Female,Mumbai,Graduate,Salaried,5,552000,721,0,1090000,Approved
+APP2383,59,Male,Delhi,High School,Salaried,36,447000,603,1,290000,Rejected
+APP2384,43,Male,Pune,Post Graduate,Business,20,771000,821,3,630000,Approved
+APP2385,30,Male,Mumbai,Post Graduate,Salaried,6,561000,799,0,1250000,Approved
+APP2386,22,Male,Bengaluru,High School,Self-Employed,0,246000,764,0,220000,Approved
+APP2387,33,Male,Mumbai,Post Graduate,Self-Employed,9,704000,685,0,1630000,Rejected
+APP2388,44,Male,Mumbai,Post Graduate,Salaried,22,1127000,662,1,1780000,Rejected
+APP2389,25,Female,Pune,Graduate,Salaried,1,594000,771,1,1470000,Approved
+APP2390,27,Male,Bengaluru,Post Graduate,Salaried,4,466000,708,1,700000,Approved
+APP2391,25,Male,Bengaluru,Graduate,Salaried,0,399000,731,0,300000,Approved
+APP2392,48,Female,Mumbai,Post Graduate,Salaried,25,2044000,654,1,3500000,Rejected
+APP2393,24,Male,Bengaluru,High School,Salaried,0,191000,761,1,270000,Approved
+APP2394,21,Male,Hyderabad,Graduate,Self-Employed,0,404000,650,1,260000,Approved
+APP2395,39,Male,Mumbai,Graduate,Salaried,17,767000,704,1,1640000,Rejected
+APP2396,33,Female,Bengaluru,Post Graduate,Salaried,11,623000,594,2,1430000,Rejected
+APP2397,43,Female,Pune,Post Graduate,Salaried,18,889000,658,0,2160000,Rejected
+APP2398,58,Male,Delhi,Graduate,Self-Employed,33,818000,727,2,1460000,Rejected
+APP2399,55,Female,Chandigarh,High School,Salaried,32,811000,670,0,1350000,Approved
+APP2400,42,Male,Bengaluru,Graduate,Salaried,20,958000,670,1,850000,Rejected
+APP2401,46,Male,Mumbai,Graduate,Salaried,21,537000,744,0,1300000,Approved
+APP2402,53,Female,Pune,PhD,Self-Employed,30,1201000,693,0,2370000,Approved
+APP2403,38,Female,Hyderabad,Post Graduate,Self-Employed,15,627000,771,2,1150000,Approved
+APP2404,47,Female,Bengaluru,Graduate,Salaried,25,545000,553,3,1030000,Rejected
+APP2405,29,Female,Chandigarh,Graduate,Salaried,7,428000,731,1,930000,Approved
+APP2406,45,Male,Delhi,Post Graduate,Salaried,20,455000,727,0,540000,Rejected
+APP2407,30,Male,Bengaluru,High School,Business,8,476000,605,0,340000,Rejected
+APP2408,28,Female,Pune,Post Graduate,Salaried,3,972000,619,2,2410000,Rejected
+APP2409,51,Male,Chandigarh,Post Graduate,Salaried,26,1613000,749,0,910000,Approved
+APP2410,43,Male,Bengaluru,Graduate,Business,21,977000,633,0,1020000,Rejected
+APP2411,36,Female,Bengaluru,Post Graduate,Salaried,11,399000,659,2,590000,Rejected
+APP2412,22,Female,Mumbai,Graduate,Salaried,0,679000,733,1,390000,Approved
+APP2413,30,Female,Bengaluru,High School,Self-Employed,7,260000,677,0,290000,Rejected
+APP2414,53,Male,Bengaluru,Graduate,Business,30,700000,725,2,1570000,Approved
+APP2415,39,Male,Hyderabad,High School,Salaried,17,902000,645,1,1580000,Rejected
+APP2416,59,Male,Hyderabad,High School,Salaried,35,417000,715,0,700000,Approved
+APP2417,57,Female,Pune,Graduate,Salaried,32,1046000,762,3,560000,Approved
+APP2418,55,Female,Chandigarh,Post Graduate,Salaried,32,1042000,716,1,1410000,Approved
+APP2419,21,Male,Delhi,Graduate,Salaried,0,348000,566,0,260000,Rejected
+APP2420,23,Female,Pune,Graduate,Salaried,0,260000,736,2,330000,Approved
+APP2421,44,Male,Bengaluru,PhD,Self-Employed,22,1102000,700,0,1410000,Approved
+APP2422,34,Male,Pune,Post Graduate,Salaried,12,498000,643,1,670000,Approved
+APP2423,54,Male,Mumbai,Post Graduate,Business,32,1414000,780,1,1600000,Approved
+APP2424,33,Male,Bengaluru,Post Graduate,Salaried,8,896000,593,0,1850000,Approved
+APP2425,27,Male,Hyderabad,Graduate,Salaried,3,227000,809,3,320000,Approved
+APP2426,25,Male,Delhi,Graduate,Salaried,2,315000,659,1,730000,Rejected
+APP2427,33,Female,Mumbai,Graduate,Salaried,11,414000,791,0,490000,Approved
+APP2428,46,Male,Bengaluru,Graduate,Salaried,22,374000,694,1,290000,Rejected
+APP2429,26,Female,Hyderabad,Graduate,Salaried,4,258000,617,0,310000,Rejected
+APP2430,52,Female,Mumbai,Graduate,Salaried,29,725000,702,3,1630000,Rejected
+APP2431,33,Male,Hyderabad,High School,Salaried,11,348000,717,1,420000,Approved
+APP2432,33,Male,Mumbai,Graduate,Salaried,9,233000,729,0,500000,Rejected
+APP2433,47,Female,Mumbai,Post Graduate,Salaried,23,616000,760,2,1160000,Approved
+APP2434,55,Male,Bengaluru,Graduate,Salaried,31,899000,643,2,910000,Rejected
+APP2435,38,Male,Bengaluru,High School,Self-Employed,14,249000,726,1,220000,Approved
+APP2436,52,Male,Hyderabad,Post Graduate,Business,28,589000,741,0,430000,Approved
+APP2437,33,Female,Hyderabad,High School,Salaried,8,667000,681,0,930000,Rejected
+APP2438,26,Female,Mumbai,PhD,Business,4,1061000,641,2,2000000,Approved
+APP2439,54,Male,Pune,Post Graduate,Self-Employed,29,456000,640,2,500000,Rejected
+APP2440,51,Male,Bengaluru,Graduate,Salaried,29,407000,742,0,980000,Approved
+APP2441,51,Male,Mumbai,Graduate,Salaried,26,761000,744,0,400000,Approved
+APP2442,56,Male,Pune,Post Graduate,Business,31,565000,647,0,1170000,Rejected
+APP2443,40,Female,Hyderabad,High School,Salaried,16,381000,617,0,320000,Approved
+APP2444,28,Female,Bengaluru,High School,Salaried,5,276000,771,3,690000,Rejected
+APP2445,44,Male,Chandigarh,Graduate,Self-Employed,22,750000,604,1,520000,Rejected
+APP2446,43,Male,Delhi,Graduate,Self-Employed,20,209000,706,1,490000,Rejected
+APP2447,36,Male,Delhi,Graduate,Business,13,204000,649,1,270000,Approved
+APP2448,46,Female,Pune,Graduate,Salaried,24,384000,592,0,410000,Rejected
+APP2449,31,Female,Mumbai,High School,Salaried,8,530000,704,0,310000,Approved
+APP2450,45,Female,Bengaluru,PhD,Salaried,21,856000,685,0,800000,Approved
+APP2451,52,Female,Bengaluru,Post Graduate,Salaried,29,440000,783,1,560000,Approved
+APP2452,24,Male,Delhi,High School,Self-Employed,0,361000,832,1,860000,Approved
+APP2453,39,Female,Pune,Post Graduate,Business,14,832000,685,3,2030000,Approved
+APP2454,47,Male,Pune,Graduate,Salaried,24,568000,758,2,370000,Approved
+APP2455,23,Female,Delhi,Post Graduate,Salaried,0,403000,759,1,650000,Approved
+APP2456,46,Male,Mumbai,Post Graduate,Salaried,23,910000,665,0,510000,Approved
+APP2457,57,Male,Hyderabad,PhD,Salaried,33,1924000,645,0,1360000,Rejected
+APP2458,53,Female,Chandigarh,High School,Salaried,30,610000,793,1,1060000,Approved
+APP2459,48,Male,Hyderabad,PhD,Business,24,1204000,675,0,1870000,Rejected
+APP2460,53,Male,Bengaluru,Graduate,Salaried,31,717000,695,1,1650000,Approved
+APP2461,35,Male,Mumbai,Graduate,Self-Employed,12,413000,679,1,950000,Rejected
+APP2462,34,Female,Mumbai,Graduate,Business,12,334000,689,0,270000,Approved
+APP2463,24,Male,Delhi,Graduate,Salaried,1,419000,661,2,740000,Rejected
+APP2464,49,Male,Bengaluru,Post Graduate,Business,27,740000,741,0,1560000,Approved
+APP2465,33,Male,Delhi,Graduate,Self-Employed,9,409000,772,0,840000,Approved
+APP2466,55,Male,Delhi,High School,Self-Employed,32,870000,674,3,1420000,Rejected
+APP2467,39,Male,Mumbai,Post Graduate,Salaried,16,796000,614,1,1210000,Rejected
+APP2468,56,Male,Delhi,Graduate,Salaried,31,1035000,700,2,1700000,Rejected
+APP2469,26,Male,Bengaluru,Post Graduate,Salaried,2,256000,608,2,340000,Rejected
+APP2470,27,Female,Pune,High School,Business,5,414000,658,0,670000,Rejected
+APP2471,34,Male,Bengaluru,Post Graduate,Self-Employed,11,463000,770,2,1060000,Rejected
+APP2472,22,Female,Chandigarh,Post Graduate,Salaried,0,333000,835,0,400000,Approved
+APP2473,40,Female,Hyderabad,High School,Salaried,18,313000,719,0,430000,Approved
+APP2474,47,Male,Bengaluru,Graduate,Salaried,25,1040000,633,0,1430000,Approved
+APP2475,47,Male,Hyderabad,High School,Self-Employed,23,685000,743,0,1530000,Approved
+APP2476,29,Female,Mumbai,Graduate,Salaried,7,324000,563,1,320000,Rejected
+APP2477,27,Male,Hyderabad,High School,Business,2,197000,655,1,270000,Approved
+APP2478,43,Female,Mumbai,Post Graduate,Self-Employed,18,688000,788,2,1380000,Approved
+APP2479,46,Male,Bengaluru,High School,Salaried,23,409000,741,0,530000,Approved
+APP2480,58,Female,Chandigarh,Post Graduate,Salaried,36,1974000,614,1,4360000,Approved
+APP2481,56,Male,Bengaluru,Post Graduate,Salaried,33,530000,597,0,840000,Rejected
+APP2482,36,Female,Bengaluru,Graduate,Business,14,242000,748,0,170000,Approved
+APP2483,27,Female,Pune,Graduate,Salaried,5,372000,694,1,460000,Approved
+APP2484,31,Male,Mumbai,Post Graduate,Salaried,6,528000,661,0,420000,Approved
+APP2485,56,Female,Hyderabad,High School,Salaried,31,618000,721,3,850000,Approved
+APP2486,39,Male,Delhi,Graduate,Salaried,17,726000,662,0,890000,Rejected
+APP2487,60,Male,Delhi,Graduate,Salaried,35,1829000,582,0,2160000,Rejected
+APP2488,47,Male,Delhi,Graduate,Salaried,25,559000,745,2,1210000,Rejected
+APP2489,44,Male,Mumbai,Graduate,Salaried,19,451000,658,2,1030000,Rejected
+APP2490,25,Male,Chandigarh,High School,Salaried,0,147000,637,0,300000,Rejected
+APP2491,44,Female,Delhi,Graduate,Business,22,661000,617,0,1340000,Rejected
+APP2492,36,Male,Mumbai,Post Graduate,Business,14,881000,712,1,2010000,Approved
+APP2493,54,Female,Bengaluru,Post Graduate,Salaried,30,803000,649,0,1880000,Approved
+APP2494,26,Female,Pune,Graduate,Salaried,1,606000,734,0,510000,Approved
+APP2495,28,Female,Pune,Graduate,Self-Employed,5,418000,681,1,960000,Approved
+APP2496,47,Female,Mumbai,High School,Salaried,24,922000,761,1,760000,Approved
+APP2497,48,Female,Delhi,Graduate,Salaried,24,716000,674,0,750000,Rejected
+APP2498,54,Male,Hyderabad,Graduate,Salaried,30,468000,658,0,970000,Rejected
+APP2499,41,Female,Delhi,Graduate,Salaried,17,416000,579,0,330000,Rejected
+APP2500,36,Male,Delhi,PhD,Salaried,13,414000,631,1,1010000,Rejected
+APP2501,33,Female,Delhi,Graduate,Self-Employed,8,220000,740,0,520000,Approved
+APP2502,35,Female,Bengaluru,Post Graduate,Salaried,12,667000,879,3,330000,Approved
+APP2503,47,Female,Chandigarh,Post Graduate,Salaried,24,1106000,622,0,1960000,Approved
+APP2504,42,Male,Pune,Post Graduate,Salaried,17,1463000,635,1,3440000,Rejected
+APP2505,32,Male,Bengaluru,Post Graduate,Salaried,9,549000,717,1,870000,Rejected
+APP2506,29,Male,Bengaluru,Graduate,Business,4,367000,725,3,580000,Rejected
+APP2507,49,Male,Pune,Post Graduate,Salaried,26,524000,656,1,880000,Approved
+APP2508,30,Male,Bengaluru,Graduate,Salaried,8,654000,701,2,1050000,Approved
+APP2509,29,Male,Mumbai,Post Graduate,Self-Employed,4,588000,601,1,980000,Approved
+APP2510,34,Female,Delhi,PhD,Salaried,10,564000,679,0,1050000,Rejected
+APP2511,55,Female,Delhi,Graduate,Self-Employed,32,984000,750,0,2370000,Approved
+APP2512,39,Male,Pune,Graduate,Salaried,17,672000,794,1,450000,Approved
+APP2513,44,Male,Bengaluru,High School,Salaried,22,228000,687,1,220000,Rejected
+APP2514,24,Male,Hyderabad,Graduate,Self-Employed,1,508000,681,2,260000,Rejected
+APP2515,34,Male,Delhi,Graduate,Salaried,11,497000,724,1,310000,Rejected
+APP2516,51,Male,Hyderabad,Graduate,Business,29,598000,763,0,540000,Approved
+APP2517,51,Female,Mumbai,Graduate,Salaried,28,579000,726,1,1330000,Approved
+APP2518,44,Male,Chandigarh,PhD,Salaried,20,1793000,652,1,2030000,Approved
+APP2519,56,Male,Bengaluru,Graduate,Business,34,1443000,718,0,2460000,Approved
+APP2520,32,Male,Bengaluru,Post Graduate,Salaried,8,1140000,754,0,1280000,Approved
+APP2521,27,Female,Hyderabad,High School,Salaried,2,196000,654,1,490000,Rejected
+APP2522,24,Male,Bengaluru,Graduate,Salaried,0,284000,617,1,250000,Rejected
+APP2523,28,Male,Pune,Post Graduate,Self-Employed,5,738000,727,0,950000,Approved
+APP2524,51,Male,Delhi,High School,Salaried,26,324000,719,1,400000,Rejected
+APP2525,57,Female,Bengaluru,PhD,Salaried,33,889000,754,1,820000,Approved
+APP2526,26,Male,Mumbai,Graduate,Self-Employed,3,192000,702,0,120000,Approved
+APP2527,41,Female,Delhi,Graduate,Self-Employed,17,1127000,658,0,1440000,Rejected
+APP2528,26,Male,Delhi,Graduate,Self-Employed,4,617000,671,2,560000,Rejected
+APP2529,54,Female,Bengaluru,Graduate,Business,29,840000,635,2,460000,Rejected
+APP2530,26,Male,Mumbai,Graduate,Salaried,4,441000,640,1,1000000,Rejected
+APP2531,46,Male,Pune,Graduate,Business,22,507000,663,0,600000,Rejected
+APP2532,24,Female,Delhi,Post Graduate,Salaried,1,401000,668,1,210000,Rejected
+APP2533,50,Female,Delhi,Graduate,Salaried,28,875000,763,1,1520000,Approved
+APP2534,57,Male,Chandigarh,High School,Salaried,32,451000,624,2,660000,Rejected
+APP2535,50,Male,Mumbai,Graduate,Salaried,25,1046000,694,0,1970000,Approved
+APP2536,31,Female,Bengaluru,High School,Salaried,8,290000,662,1,350000,Rejected
+APP2537,54,Male,Delhi,Graduate,Self-Employed,32,527000,786,1,410000,Approved
+APP2538,33,Male,Delhi,Graduate,Salaried,9,757000,713,2,1350000,Rejected
+APP2539,51,Female,Mumbai,Post Graduate,Salaried,27,787000,675,1,1020000,Approved
+APP2540,54,Male,Pune,High School,Business,29,701000,746,0,1580000,Rejected
+APP2541,40,Male,Delhi,Graduate,Salaried,17,455000,701,1,520000,Rejected
+APP2542,45,Male,Hyderabad,Post Graduate,Salaried,20,291000,669,1,270000,Rejected
+APP2543,55,Male,Chandigarh,Graduate,Salaried,33,951000,789,0,830000,Approved
+APP2544,28,Male,Bengaluru,Post Graduate,Salaried,4,293000,739,0,300000,Approved
+APP2545,21,Female,Mumbai,Post Graduate,Business,0,710000,800,0,690000,Approved
+APP2546,38,Male,Delhi,High School,Salaried,14,217000,766,1,330000,Approved
+APP2547,28,Male,Delhi,Graduate,Salaried,3,187000,743,1,230000,Rejected
+APP2548,56,Female,Mumbai,Post Graduate,Self-Employed,34,1100000,705,0,2680000,Approved
+APP2549,55,Female,Hyderabad,Graduate,Salaried,30,848000,632,0,770000,Rejected
+APP2550,36,Male,Delhi,Post Graduate,Self-Employed,12,626000,739,1,1490000,Approved
+APP2551,33,Male,Pune,PhD,Salaried,11,450000,702,1,530000,Rejected
+APP2552,49,Male,Pune,Post Graduate,Salaried,26,1164000,738,1,1710000,Approved
+APP2553,39,Female,Delhi,Graduate,Salaried,17,299000,697,0,720000,Rejected
+APP2554,24,Male,Delhi,Post Graduate,Self-Employed,0,382000,656,0,790000,Approved
+APP2555,47,Female,Pune,Graduate,Salaried,23,447000,637,2,1070000,Rejected
+APP2556,50,Male,Pune,High School,Salaried,28,472000,739,0,740000,Approved
+APP2557,23,Male,Mumbai,Graduate,Salaried,0,520000,774,0,590000,Approved
+APP2558,52,Male,Hyderabad,Graduate,Salaried,27,519000,680,0,960000,Rejected
+APP2559,42,Male,Delhi,PhD,Business,20,1117000,724,1,2090000,Approved
+APP2560,54,Female,Mumbai,Graduate,Salaried,32,986000,780,0,570000,Approved
+APP2561,55,Female,Delhi,Graduate,Salaried,30,361000,648,3,260000,Rejected
+APP2562,47,Male,Bengaluru,PhD,Salaried,22,584000,677,0,1400000,Approved
+APP2563,34,Female,Delhi,Graduate,Salaried,11,404000,631,0,780000,Approved
+APP2564,35,Female,Delhi,Graduate,Salaried,10,363000,768,1,780000,Approved
+APP2565,49,Male,Pune,Graduate,Salaried,24,709000,713,0,620000,Rejected
+APP2566,23,Male,Bengaluru,Graduate,Self-Employed,1,174000,670,0,430000,Approved
+APP2567,30,Female,Pune,High School,Salaried,5,442000,599,0,490000,Rejected
+APP2568,41,Male,Pune,Post Graduate,Self-Employed,16,882000,687,0,690000,Approved
+APP2569,58,Female,Bengaluru,Post Graduate,Salaried,34,910000,757,1,1110000,Approved
+APP2570,51,Female,Delhi,PhD,Salaried,27,598000,680,0,720000,Approved
+APP2571,53,Male,Pune,High School,Business,31,588000,672,1,360000,Rejected
+APP2572,28,Female,Delhi,Post Graduate,Business,4,406000,736,0,890000,Approved
+APP2573,32,Male,Mumbai,Post Graduate,Salaried,8,689000,624,1,1540000,Rejected
+APP2574,31,Male,Mumbai,Graduate,Business,8,426000,701,3,380000,Rejected
+APP2575,50,Male,Delhi,Graduate,Salaried,26,876000,733,2,1400000,Approved
+APP2576,42,Female,Delhi,Graduate,Salaried,19,472000,651,3,1060000,Rejected
+APP2577,29,Male,Bengaluru,Graduate,Salaried,5,735000,648,1,920000,Approved
+APP2578,50,Female,Pune,High School,Salaried,28,218000,712,0,330000,Approved
+APP2579,46,Male,Mumbai,Post Graduate,Self-Employed,24,520000,692,0,510000,Approved
+APP2580,56,Female,Mumbai,High School,Salaried,33,746000,684,1,1070000,Approved
+APP2581,43,Female,Delhi,Graduate,Salaried,19,307000,710,0,350000,Approved
+APP2582,26,Male,Bengaluru,Graduate,Self-Employed,2,518000,711,1,1110000,Approved
+APP2583,56,Female,Bengaluru,Post Graduate,Salaried,32,572000,643,0,470000,Rejected
+APP2584,28,Female,Chandigarh,Graduate,Business,4,419000,658,2,240000,Rejected
+APP2585,23,Male,Delhi,Graduate,Salaried,1,262000,724,0,600000,Approved
+APP2586,52,Male,Hyderabad,PhD,Salaried,28,890000,765,0,750000,Approved
+APP2587,39,Male,Chandigarh,Graduate,Salaried,16,563000,778,0,900000,Approved
+APP2588,46,Male,Mumbai,Post Graduate,Salaried,23,732000,647,1,1400000,Rejected
+APP2589,26,Male,Pune,Graduate,Self-Employed,4,346000,763,3,400000,Rejected
+APP2590,49,Male,Hyderabad,Post Graduate,Salaried,26,1930000,743,1,4550000,Rejected
+APP2591,37,Male,Bengaluru,Post Graduate,Salaried,14,629000,696,1,740000,Approved
+APP2592,60,Female,Mumbai,Post Graduate,Salaried,35,675000,727,1,600000,Approved
+APP2593,46,Female,Bengaluru,Graduate,Self-Employed,24,908000,747,0,570000,Rejected
+APP2594,58,Female,Hyderabad,Graduate,Salaried,33,1061000,804,1,2440000,Approved
+APP2595,52,Male,Delhi,Graduate,Salaried,30,1166000,635,1,1090000,Rejected
+APP2596,54,Male,Bengaluru,Post Graduate,Salaried,32,1903000,734,1,4370000,Approved
+APP2597,24,Male,Delhi,Graduate,Salaried,0,254000,690,0,360000,Approved
+APP2598,52,Male,Hyderabad,High School,Salaried,29,858000,686,0,2030000,Rejected
+APP2599,45,Female,Pune,High School,Salaried,22,759000,766,0,510000,Approved
+APP2600,36,Male,Delhi,PhD,Business,13,764000,747,0,1690000,Approved
+APP2601,33,Female,Pune,High School,Salaried,9,399000,638,0,980000,Approved
+APP2602,46,Female,Pune,High School,Self-Employed,21,142000,681,0,270000,Approved
+APP2603,28,Male,Delhi,High School,Self-Employed,3,252000,712,1,190000,Approved
+APP2604,28,Female,Bengaluru,Post Graduate,Salaried,6,1074000,614,2,2680000,Rejected
+APP2605,55,Male,Pune,Graduate,Salaried,31,358000,749,1,750000,Approved
+APP2606,51,Female,Mumbai,Post Graduate,Salaried,26,659000,694,1,610000,Rejected
+APP2607,44,Male,Bengaluru,Post Graduate,Salaried,22,838000,708,1,2050000,Rejected
+APP2608,51,Male,Chandigarh,Graduate,Salaried,26,824000,718,0,550000,Rejected
+APP2609,33,Female,Bengaluru,Post Graduate,Business,10,1102000,806,0,840000,Approved
+APP2610,49,Male,Bengaluru,Graduate,Salaried,26,323000,700,1,170000,Approved
+APP2611,29,Male,Delhi,Graduate,Salaried,7,438000,677,1,740000,Approved
+APP2612,38,Male,Delhi,Graduate,Self-Employed,14,709000,801,1,930000,Approved
+APP2613,26,Male,Hyderabad,High School,Salaried,4,191000,668,2,130000,Approved
+APP2614,36,Male,Pune,Graduate,Salaried,13,484000,667,2,720000,Rejected
+APP2615,34,Female,Hyderabad,Graduate,Salaried,12,1023000,616,2,2310000,Rejected
+APP2616,37,Female,Bengaluru,Graduate,Salaried,13,833000,762,0,570000,Approved
+APP2617,40,Male,Bengaluru,Post Graduate,Self-Employed,17,831000,714,3,1480000,Approved
+APP2618,22,Female,Bengaluru,Graduate,Salaried,0,130000,726,1,110000,Approved
+APP2619,34,Female,Pune,High School,Salaried,11,359000,708,1,550000,Rejected
+APP2620,54,Male,Mumbai,Graduate,Self-Employed,29,816000,690,1,970000,Rejected
+APP2621,38,Female,Bengaluru,Graduate,Salaried,15,454000,652,0,480000,Approved
+APP2622,42,Male,Bengaluru,High School,Business,19,439000,652,0,230000,Rejected
+APP2623,25,Female,Pune,Graduate,Salaried,0,1269000,724,2,2100000,Rejected
+APP2624,36,Female,Delhi,Graduate,Salaried,11,432000,706,1,600000,Rejected
+APP2625,59,Female,Delhi,Graduate,Salaried,35,542000,795,3,1020000,Approved
+APP2626,42,Female,Delhi,PhD,Salaried,18,940000,653,0,820000,Rejected
+APP2627,21,Female,Delhi,Post Graduate,Self-Employed,0,406000,669,1,1000000,Approved
+APP2628,49,Male,Hyderabad,Graduate,Salaried,26,578000,638,1,310000,Rejected
+APP2629,51,Female,Pune,Post Graduate,Salaried,27,805000,780,0,720000,Approved
+APP2630,36,Male,Pune,High School,Self-Employed,11,515000,625,1,920000,Rejected
+APP2631,22,Male,Mumbai,Graduate,Salaried,0,406000,744,0,310000,Approved
+APP2632,54,Male,Delhi,Post Graduate,Salaried,32,576000,784,0,590000,Approved
+APP2633,31,Female,Bengaluru,Graduate,Salaried,6,400000,690,0,600000,Approved
+APP2634,57,Female,Hyderabad,High School,Salaried,32,725000,741,1,1460000,Rejected
+APP2635,35,Female,Bengaluru,Graduate,Salaried,11,390000,572,1,870000,Rejected
+APP2636,36,Male,Bengaluru,Post Graduate,Self-Employed,11,929000,675,2,1050000,Approved
+APP2637,52,Male,Mumbai,Graduate,Self-Employed,29,954000,600,2,1730000,Rejected
+APP2638,26,Male,Delhi,High School,Business,1,204000,709,3,110000,Rejected
+APP2639,22,Female,Bengaluru,High School,Self-Employed,0,337000,699,3,770000,Rejected
+APP2640,51,Male,Bengaluru,Graduate,Business,27,1480000,653,1,2730000,Rejected
+APP2641,58,Male,Mumbai,High School,Self-Employed,35,1195000,754,0,2750000,Approved
+APP2642,60,Female,Mumbai,High School,Salaried,36,640000,719,1,590000,Approved
+APP2643,26,Female,Pune,Graduate,Salaried,1,541000,667,0,810000,Approved
+APP2644,26,Male,Mumbai,Graduate,Salaried,1,289000,668,1,570000,Rejected
+APP2645,34,Male,Bengaluru,High School,Salaried,12,216000,611,0,120000,Approved
+APP2646,49,Male,Mumbai,Post Graduate,Salaried,26,1018000,687,1,2220000,Rejected
+APP2647,57,Female,Pune,Graduate,Self-Employed,32,825000,824,1,1580000,Approved
+APP2648,54,Female,Mumbai,Post Graduate,Self-Employed,29,1071000,656,0,2220000,Rejected
+APP2649,35,Male,Bengaluru,Graduate,Self-Employed,12,476000,723,2,390000,Approved
+APP2650,57,Male,Chandigarh,Graduate,Salaried,32,851000,666,0,1750000,Approved
+APP2651,31,Male,Pune,Graduate,Salaried,8,359000,746,1,590000,Approved
+APP2652,25,Female,Pune,Post Graduate,Salaried,0,556000,725,0,440000,Rejected
+APP2653,38,Female,Mumbai,Graduate,Business,14,702000,685,0,540000,Approved
+APP2654,24,Female,Hyderabad,Graduate,Salaried,1,369000,593,1,820000,Rejected
+APP2655,48,Male,Mumbai,Post Graduate,Salaried,24,1081000,668,0,1400000,Approved
+APP2656,60,Male,Chandigarh,Graduate,Salaried,36,402000,770,0,420000,Approved
+APP2657,25,Female,Hyderabad,Graduate,Salaried,2,282000,684,2,350000,Approved
+APP2658,25,Female,Bengaluru,Post Graduate,Business,3,877000,736,0,1640000,Approved
+APP2659,28,Female,Hyderabad,Graduate,Salaried,6,853000,670,3,660000,Approved
+APP2660,28,Male,Bengaluru,Graduate,Salaried,6,466000,588,1,380000,Rejected
+APP2661,42,Female,Pune,Post Graduate,Salaried,17,642000,724,0,1160000,Approved
+APP2662,43,Male,Delhi,Graduate,Salaried,21,353000,717,0,810000,Approved
+APP2663,59,Female,Chandigarh,Graduate,Salaried,37,965000,664,2,1780000,Approved
+APP2664,38,Male,Hyderabad,Post Graduate,Salaried,14,855000,677,0,2040000,Rejected
+APP2665,58,Male,Delhi,Graduate,Salaried,34,432000,716,1,460000,Rejected
+APP2666,51,Female,Mumbai,Graduate,Salaried,28,856000,663,1,1030000,Rejected
+APP2667,55,Male,Bengaluru,Post Graduate,Salaried,32,1133000,719,1,1410000,Approved
+APP2668,28,Female,Pune,Graduate,Self-Employed,3,471000,686,0,570000,Rejected
+APP2669,39,Female,Delhi,PhD,Self-Employed,16,520000,559,0,540000,Approved
+APP2670,57,Male,Chandigarh,Post Graduate,Self-Employed,35,1235000,690,0,2580000,Approved
+APP2671,51,Male,Mumbai,Post Graduate,Business,26,448000,663,1,480000,Approved
+APP2672,29,Female,Chandigarh,Graduate,Self-Employed,7,782000,649,1,1040000,Rejected
+APP2673,54,Male,Pune,Graduate,Salaried,29,738000,722,0,1070000,Approved
+APP2674,51,Female,Bengaluru,Post Graduate,Salaried,26,512000,670,1,1280000,Approved
+APP2675,26,Female,Mumbai,Post Graduate,Salaried,2,824000,731,0,950000,Approved
+APP2676,23,Male,Delhi,Graduate,Salaried,0,586000,763,1,1100000,Approved
+APP2677,31,Male,Delhi,Graduate,Salaried,6,325000,707,0,380000,Approved
+APP2678,39,Female,Bengaluru,Graduate,Salaried,17,1297000,607,0,2720000,Approved
+APP2679,27,Male,Pune,High School,Salaried,5,222000,655,0,280000,Approved
+APP2680,22,Male,Hyderabad,Graduate,Salaried,0,419000,753,3,230000,Rejected
+APP2681,25,Male,Mumbai,Graduate,Self-Employed,2,620000,683,2,960000,Rejected
+APP2682,33,Male,Chandigarh,Graduate,Salaried,11,190000,651,0,220000,Rejected
+APP2683,36,Male,Mumbai,High School,Salaried,12,576000,693,2,590000,Approved
+APP2684,33,Female,Chandigarh,High School,Salaried,8,345000,729,0,370000,Approved
+APP2685,38,Female,Chandigarh,High School,Salaried,13,392000,714,0,200000,Approved
+APP2686,49,Female,Delhi,Graduate,Self-Employed,26,426000,737,2,840000,Approved
+APP2687,30,Male,Hyderabad,High School,Salaried,5,378000,650,0,600000,Rejected
+APP2688,39,Male,Pune,PhD,Salaried,14,501000,682,2,890000,Approved
+APP2689,50,Male,Pune,Graduate,Salaried,26,444000,684,3,730000,Rejected
+APP2690,23,Female,Hyderabad,High School,Salaried,0,248000,697,0,310000,Approved
+APP2691,58,Male,Bengaluru,Post Graduate,Business,34,595000,574,2,840000,Approved
+APP2692,60,Male,Bengaluru,PhD,Salaried,35,2325000,685,2,3380000,Approved
+APP2693,32,Female,Mumbai,Post Graduate,Salaried,10,337000,619,0,790000,Rejected
+APP2694,56,Male,Hyderabad,Graduate,Salaried,33,565000,781,0,680000,Approved
+APP2695,31,Male,Hyderabad,Graduate,Salaried,7,380000,791,0,310000,Approved
+APP2696,57,Male,Delhi,Graduate,Salaried,32,748000,798,0,500000,Approved
+APP2697,47,Male,Pune,Graduate,Self-Employed,24,860000,747,0,1010000,Approved
+APP2698,30,Female,Mumbai,Post Graduate,Salaried,7,745000,670,0,1230000,Approved
+APP2699,23,Male,Delhi,Post Graduate,Self-Employed,0,408000,756,0,680000,Rejected
+APP2700,36,Male,Delhi,Graduate,Salaried,13,422000,687,0,830000,Rejected
+APP2701,50,Male,Bengaluru,Post Graduate,Self-Employed,28,865000,735,0,1570000,Approved
+APP2702,30,Female,Mumbai,Post Graduate,Salaried,6,730000,645,1,490000,Approved
+APP2703,41,Male,Mumbai,Post Graduate,Salaried,19,924000,664,1,1180000,Rejected
+APP2704,25,Female,Delhi,Graduate,Salaried,1,307000,726,1,380000,Rejected
+APP2705,37,Female,Mumbai,Graduate,Self-Employed,14,221000,804,1,160000,Approved
+APP2706,22,Female,Pune,Graduate,Salaried,0,871000,697,2,1460000,Rejected
+APP2707,60,Male,Delhi,Post Graduate,Salaried,37,1521000,833,1,3120000,Approved
+APP2708,41,Male,Bengaluru,Post Graduate,Salaried,17,744000,862,0,440000,Approved
+APP2709,54,Male,Bengaluru,Post Graduate,Salaried,32,1067000,623,0,1660000,Rejected
+APP2710,25,Female,Delhi,Post Graduate,Salaried,2,391000,697,1,290000,Approved
+APP2711,27,Female,Mumbai,Post Graduate,Salaried,2,322000,642,1,660000,Approved
+APP2712,28,Male,Hyderabad,Graduate,Self-Employed,6,369000,691,0,600000,Approved
+APP2713,43,Female,Chandigarh,Post Graduate,Self-Employed,18,626000,667,1,400000,Rejected
+APP2714,55,Female,Hyderabad,High School,Salaried,31,457000,695,3,700000,Rejected
+APP2715,45,Female,Delhi,Post Graduate,Salaried,22,417000,756,1,410000,Approved
+APP2716,40,Female,Pune,High School,Salaried,16,372000,755,0,340000,Approved
+APP2717,58,Female,Mumbai,PhD,Salaried,35,1561000,714,2,2860000,Approved
+APP2718,28,Female,Delhi,Post Graduate,Salaried,4,413000,699,0,540000,Approved
+APP2719,27,Male,Bengaluru,High School,Business,5,334000,706,0,790000,Rejected
+APP2720,47,Male,Chandigarh,Post Graduate,Salaried,24,341000,707,0,800000,Approved
+APP2721,55,Female,Hyderabad,Post Graduate,Business,32,857000,733,3,1890000,Rejected
+APP2722,31,Male,Mumbai,High School,Salaried,6,322000,699,0,430000,Rejected
+APP2723,31,Male,Delhi,Graduate,Salaried,6,258000,729,2,600000,Rejected
+APP2724,42,Female,Hyderabad,Graduate,Salaried,19,281000,621,0,180000,Rejected
+APP2725,52,Male,Chandigarh,Graduate,Salaried,28,807000,746,0,1660000,Rejected
+APP2726,32,Male,Bengaluru,Post Graduate,Business,7,389000,803,0,470000,Approved
+APP2727,53,Female,Delhi,Post Graduate,Self-Employed,30,1083000,710,0,2420000,Rejected
+APP2728,41,Male,Bengaluru,Graduate,Business,19,474000,615,0,270000,Approved
+APP2729,49,Female,Pune,Graduate,Salaried,24,804000,779,0,1330000,Approved
+APP2730,46,Female,Bengaluru,Graduate,Salaried,22,524000,680,1,330000,Approved
+APP2731,40,Male,Mumbai,High School,Self-Employed,17,236000,522,1,260000,Rejected
+APP2732,42,Male,Mumbai,High School,Business,17,416000,686,0,680000,Rejected
+APP2733,60,Male,Mumbai,Graduate,Salaried,35,700000,735,2,540000,Approved
+APP2734,36,Female,Delhi,High School,Self-Employed,14,525000,722,2,990000,Rejected
+APP2735,58,Male,Mumbai,Graduate,Salaried,35,666000,773,1,1020000,Rejected
+APP2736,52,Male,Chandigarh,Post Graduate,Self-Employed,27,713000,736,0,680000,Rejected
+APP2737,28,Female,Delhi,PhD,Salaried,6,924000,707,0,1460000,Rejected
+APP2738,55,Female,Pune,Graduate,Business,32,1191000,582,0,1660000,Rejected
+APP2739,36,Female,Pune,Graduate,Business,12,652000,633,0,370000,Approved
+APP2740,28,Female,Mumbai,Post Graduate,Salaried,6,796000,710,0,1530000,Approved
+APP2741,31,Male,Bengaluru,Post Graduate,Salaried,8,658000,739,3,1270000,Rejected
+APP2742,26,Male,Delhi,Post Graduate,Salaried,3,669000,638,1,1550000,Rejected
+APP2743,34,Male,Pune,High School,Salaried,12,549000,663,0,1310000,Rejected
+APP2744,25,Male,Pune,Post Graduate,Salaried,1,553000,727,1,690000,Approved
+APP2745,42,Male,Pune,High School,Salaried,18,452000,586,0,810000,Rejected
+APP2746,60,Female,Bengaluru,High School,Salaried,37,708000,584,2,1210000,Rejected
+APP2747,59,Female,Chandigarh,Graduate,Salaried,36,2135000,686,1,1290000,Rejected
+APP2748,58,Female,Hyderabad,Graduate,Salaried,33,768000,714,1,1500000,Approved
+APP2749,30,Male,Bengaluru,Post Graduate,Business,7,489000,671,0,510000,Approved
+APP2750,30,Male,Pune,Graduate,Salaried,8,381000,563,1,510000,Rejected
+APP2751,48,Female,Mumbai,PhD,Business,26,1003000,701,1,1750000,Rejected
+APP2752,59,Male,Chandigarh,Graduate,Salaried,36,900000,620,0,1360000,Rejected
+APP2753,54,Male,Bengaluru,Post Graduate,Salaried,32,592000,738,0,630000,Approved
+APP2754,29,Male,Hyderabad,Graduate,Business,6,191000,693,1,430000,Approved
+APP2755,50,Female,Mumbai,High School,Salaried,27,604000,715,2,420000,Rejected
+APP2756,41,Male,Chandigarh,High School,Salaried,18,232000,737,1,400000,Rejected
+APP2757,38,Male,Delhi,Graduate,Salaried,14,558000,668,3,490000,Rejected
+APP2758,40,Male,Bengaluru,Graduate,Business,17,568000,748,1,1330000,Rejected
+APP2759,42,Female,Delhi,Graduate,Salaried,20,910000,773,2,2160000,Approved
+APP2760,57,Female,Delhi,Graduate,Salaried,35,1557000,723,0,3000000,Approved
+APP2761,52,Female,Pune,High School,Salaried,27,622000,778,1,1410000,Approved
+APP2762,22,Male,Delhi,Graduate,Salaried,0,296000,662,1,600000,Rejected
+APP2763,51,Male,Mumbai,Graduate,Self-Employed,28,428000,754,0,770000,Approved
+APP2764,33,Female,Delhi,Post Graduate,Salaried,10,418000,715,2,830000,Approved
+APP2765,34,Female,Hyderabad,High School,Self-Employed,9,367000,641,0,850000,Rejected
+APP2766,44,Male,Delhi,PhD,Business,20,389000,695,1,360000,Approved
+APP2767,60,Female,Mumbai,Post Graduate,Salaried,36,1048000,668,0,2050000,Approved
+APP2768,23,Male,Hyderabad,Graduate,Salaried,0,368000,666,3,320000,Rejected
+APP2769,41,Male,Pune,Post Graduate,Salaried,16,847000,704,2,1200000,Approved
+APP2770,30,Male,Pune,Graduate,Salaried,6,369000,762,0,440000,Rejected
+APP2771,57,Female,Chandigarh,Graduate,Salaried,32,778000,680,0,1380000,Approved
+APP2772,39,Female,Delhi,Post Graduate,Salaried,16,488000,707,0,870000,Approved
+APP2773,55,Female,Pune,Post Graduate,Salaried,33,790000,612,0,1820000,Rejected
+APP2774,56,Male,Pune,Graduate,Self-Employed,33,376000,706,2,820000,Rejected
+APP2775,25,Female,Pune,Post Graduate,Salaried,0,484000,768,2,310000,Approved
+APP2776,51,Male,Pune,High School,Business,29,1043000,747,2,880000,Rejected
+APP2777,52,Male,Delhi,High School,Salaried,28,586000,728,0,350000,Approved
+APP2778,54,Male,Delhi,Graduate,Salaried,32,865000,668,1,1660000,Rejected
+APP2779,60,Male,Pune,Graduate,Salaried,35,539000,641,1,640000,Rejected
+APP2780,51,Male,Bengaluru,Graduate,Salaried,26,1161000,694,2,2840000,Rejected
+APP2781,54,Male,Mumbai,Graduate,Salaried,30,526000,620,0,490000,Rejected
+APP2782,49,Male,Delhi,Graduate,Self-Employed,26,902000,626,0,2180000,Rejected
+APP2783,32,Male,Bengaluru,Post Graduate,Business,8,573000,755,1,1150000,Approved
+APP2784,54,Male,Delhi,Post Graduate,Salaried,31,621000,645,0,1260000,Approved
+APP2785,49,Female,Pune,Graduate,Self-Employed,25,966000,806,3,1660000,Approved
+APP2786,48,Female,Mumbai,Graduate,Salaried,26,659000,614,0,1500000,Rejected
+APP2787,59,Male,Hyderabad,Post Graduate,Salaried,36,1092000,725,3,1060000,Approved
+APP2788,50,Female,Delhi,High School,Salaried,25,616000,630,0,1380000,Rejected
+APP2789,34,Female,Bengaluru,Graduate,Business,12,477000,710,0,1080000,Approved
+APP2790,33,Male,Delhi,Post Graduate,Salaried,9,482000,638,0,830000,Rejected
+APP2791,34,Male,Pune,High School,Self-Employed,11,455000,702,1,830000,Approved
+APP2792,27,Male,Bengaluru,Post Graduate,Salaried,3,418000,690,3,400000,Approved
+APP2793,24,Female,Delhi,Post Graduate,Self-Employed,0,473000,672,1,700000,Rejected
+APP2794,51,Female,Chandigarh,Graduate,Salaried,26,501000,730,2,840000,Rejected
+APP2795,52,Male,Pune,Graduate,Salaried,28,377000,789,2,430000,Rejected
+APP2796,27,Female,Mumbai,Graduate,Self-Employed,5,315000,664,3,180000,Approved
+APP2797,36,Female,Hyderabad,Graduate,Salaried,12,395000,752,0,950000,Rejected
+APP2798,57,Female,Mumbai,Post Graduate,Salaried,33,957000,704,1,2020000,Approved
+APP2799,54,Female,Chandigarh,Graduate,Self-Employed,31,1174000,698,0,1440000,Rejected
+APP2800,44,Female,Mumbai,Graduate,Salaried,22,305000,830,0,480000,Approved
+APP2801,59,Male,Chandigarh,Post Graduate,Salaried,34,1024000,570,0,1720000,Rejected
+APP2802,34,Female,Delhi,Graduate,Salaried,10,190000,659,0,460000,Approved
+APP2803,54,Male,Pune,High School,Salaried,31,386000,592,2,620000,Rejected
+APP2804,58,Male,Mumbai,Graduate,Salaried,35,652000,681,0,1270000,Rejected
+APP2805,44,Female,Mumbai,Graduate,Salaried,19,228000,686,0,480000,Approved
+APP2806,27,Male,Bengaluru,PhD,Self-Employed,3,292000,900,0,200000,Approved
+APP2807,32,Male,Delhi,Graduate,Business,7,458000,720,0,760000,Rejected
+APP2808,41,Female,Delhi,Graduate,Self-Employed,19,579000,806,1,1370000,Approved
+APP2809,32,Female,Delhi,PhD,Salaried,10,683000,776,1,1470000,Approved
+APP2810,24,Female,Pune,Graduate,Salaried,1,274000,673,1,640000,Rejected
+APP2811,27,Male,Delhi,Post Graduate,Self-Employed,2,1139000,728,0,940000,Rejected
+APP2812,59,Female,Bengaluru,High School,Self-Employed,35,600000,799,3,1230000,Approved
+APP2813,36,Male,Mumbai,Graduate,Self-Employed,14,356000,710,0,380000,Rejected
+APP2814,44,Female,Delhi,High School,Salaried,19,881000,712,1,1980000,Rejected
+APP2815,38,Female,Chandigarh,Post Graduate,Salaried,16,837000,729,1,1730000,Approved
+APP2816,53,Female,Bengaluru,Graduate,Business,30,616000,610,2,770000,Rejected
+APP2817,25,Male,Bengaluru,Graduate,Salaried,1,609000,651,2,1010000,Approved
+APP2818,32,Male,Pune,High School,Salaried,10,393000,719,2,570000,Rejected
+APP2819,44,Female,Hyderabad,Graduate,Business,21,759000,732,0,1810000,Rejected
+APP2820,53,Male,Mumbai,High School,Salaried,31,644000,645,3,1040000,Rejected
+APP2821,39,Female,Delhi,Graduate,Business,14,333000,680,2,220000,Rejected
+APP2822,49,Male,Bengaluru,Post Graduate,Salaried,25,1177000,692,0,1850000,Rejected
+APP2823,53,Male,Delhi,Graduate,Salaried,31,779000,690,2,420000,Approved
+APP2824,46,Male,Delhi,High School,Salaried,21,314000,740,3,240000,Rejected
+APP2825,53,Female,Chandigarh,Graduate,Self-Employed,28,504000,706,1,750000,Approved
+APP2826,59,Female,Bengaluru,High School,Salaried,37,981000,709,1,1400000,Approved
+APP2827,29,Female,Mumbai,Post Graduate,Self-Employed,5,443000,615,2,280000,Rejected
+APP2828,38,Male,Delhi,High School,Salaried,15,420000,637,2,500000,Rejected
+APP2829,30,Female,Pune,Post Graduate,Self-Employed,7,698000,718,2,750000,Approved
+APP2830,37,Male,Bengaluru,Graduate,Salaried,15,541000,604,0,580000,Rejected
+APP2831,21,Female,Delhi,Post Graduate,Salaried,0,250000,715,0,350000,Approved
+APP2832,48,Male,Chandigarh,Post Graduate,Salaried,23,986000,660,0,560000,Approved
+APP2833,30,Male,Chandigarh,High School,Self-Employed,7,504000,651,1,280000,Rejected
+APP2834,54,Male,Chandigarh,Post Graduate,Salaried,32,1317000,738,0,1280000,Approved
+APP2835,49,Male,Hyderabad,PhD,Self-Employed,24,1857000,659,1,3590000,Rejected
+APP2836,34,Female,Bengaluru,Graduate,Salaried,12,557000,648,2,1320000,Approved
+APP2837,39,Female,Mumbai,Graduate,Self-Employed,14,686000,659,3,1380000,Rejected
+APP2838,47,Female,Bengaluru,Graduate,Business,22,1132000,702,0,740000,Approved
+APP2839,37,Male,Delhi,High School,Salaried,15,367000,863,1,790000,Approved
+APP2840,29,Female,Bengaluru,Post Graduate,Salaried,4,1007000,573,0,2150000,Rejected
+APP2841,22,Male,Delhi,Post Graduate,Business,0,922000,698,2,2020000,Rejected
+APP2842,43,Female,Delhi,Graduate,Business,18,751000,685,0,1470000,Rejected
+APP2843,42,Male,Pune,High School,Business,18,920000,756,0,940000,Rejected
+APP2844,51,Male,Mumbai,Graduate,Salaried,29,983000,677,0,1460000,Rejected
+APP2845,26,Male,Pune,Graduate,Salaried,2,272000,552,0,380000,Rejected
+APP2846,23,Male,Pune,Graduate,Salaried,0,582000,778,1,330000,Approved
+APP2847,50,Male,Hyderabad,PhD,Salaried,26,1158000,634,0,1830000,Approved
+APP2848,50,Male,Bengaluru,Post Graduate,Salaried,26,963000,695,1,990000,Approved
+APP2849,52,Male,Hyderabad,Post Graduate,Salaried,28,907000,617,3,2180000,Rejected
+APP2850,21,Female,Bengaluru,Graduate,Salaried,0,637000,634,1,1170000,Rejected
+APP2851,47,Female,Chandigarh,Post Graduate,Salaried,24,974000,669,1,2060000,Rejected
+APP2852,59,Male,Hyderabad,PhD,Salaried,34,918000,750,3,520000,Approved
+APP2853,51,Male,Delhi,High School,Salaried,29,682000,749,0,1310000,Rejected
+APP2854,39,Female,Mumbai,Graduate,Self-Employed,17,719000,663,2,1510000,Rejected
+APP2855,40,Male,Mumbai,High School,Salaried,16,315000,729,1,450000,Rejected
+APP2856,37,Female,Mumbai,Post Graduate,Business,14,527000,676,0,530000,Approved
+APP2857,23,Male,Delhi,Graduate,Business,0,317000,705,0,470000,Approved
+APP2858,49,Male,Hyderabad,Post Graduate,Business,24,612000,708,1,980000,Rejected
+APP2859,42,Male,Delhi,Graduate,Self-Employed,18,631000,736,0,860000,Approved
+APP2860,41,Male,Delhi,Post Graduate,Salaried,17,1006000,662,2,1140000,Approved
+APP2861,58,Male,Pune,Post Graduate,Salaried,33,2029000,691,2,3730000,Rejected
+APP2862,50,Male,Delhi,Post Graduate,Salaried,26,1316000,711,1,3000000,Approved
+APP2863,59,Female,Mumbai,Post Graduate,Salaried,34,1464000,704,2,1520000,Approved
+APP2864,24,Female,Chandigarh,Graduate,Salaried,0,584000,651,1,1320000,Approved
+APP2865,59,Male,Pune,Post Graduate,Business,34,1660000,801,2,1010000,Approved
+APP2866,43,Female,Mumbai,High School,Business,18,379000,671,1,710000,Rejected
+APP2867,37,Male,Delhi,High School,Self-Employed,15,544000,744,0,650000,Approved
+APP2868,43,Female,Mumbai,Post Graduate,Salaried,18,778000,711,1,1210000,Approved
+APP2869,22,Male,Chandigarh,Post Graduate,Business,0,437000,771,1,530000,Approved
+APP2870,58,Male,Hyderabad,Post Graduate,Self-Employed,34,811000,568,0,540000,Rejected
+APP2871,46,Female,Delhi,Graduate,Salaried,24,512000,821,0,430000,Approved
+APP2872,22,Female,Pune,Graduate,Salaried,0,332000,686,0,820000,Rejected
+APP2873,57,Male,Mumbai,Post Graduate,Salaried,32,568000,625,0,760000,Rejected
+APP2874,39,Male,Pune,Graduate,Salaried,17,662000,706,1,1590000,Approved
+APP2875,25,Female,Mumbai,Graduate,Self-Employed,2,383000,833,2,590000,Approved
+APP2876,46,Female,Delhi,Post Graduate,Salaried,24,815000,728,2,1870000,Rejected
+APP2877,23,Female,Delhi,Graduate,Salaried,0,423000,625,2,590000,Rejected
+APP2878,43,Female,Mumbai,Post Graduate,Salaried,19,935000,671,0,2320000,Approved
+APP2879,51,Female,Hyderabad,Post Graduate,Business,29,688000,778,0,1000000,Approved
+APP2880,23,Female,Hyderabad,Post Graduate,Salaried,0,441000,615,2,450000,Rejected
+APP2881,52,Female,Pune,Post Graduate,Self-Employed,30,468000,687,0,400000,Rejected
+APP2882,44,Male,Pune,PhD,Salaried,19,359000,681,1,230000,Rejected
+APP2883,33,Male,Delhi,PhD,Self-Employed,9,322000,827,1,230000,Approved
+APP2884,29,Female,Mumbai,Graduate,Self-Employed,4,746000,681,1,1390000,Approved
+APP2885,21,Female,Hyderabad,Graduate,Self-Employed,0,178000,777,1,220000,Approved
+APP2886,28,Male,Chandigarh,Post Graduate,Self-Employed,5,621000,658,1,1400000,Approved
+APP2887,32,Male,Mumbai,PhD,Salaried,10,1291000,650,0,1160000,Approved
+APP2888,56,Male,Pune,Graduate,Salaried,33,636000,758,0,1510000,Approved
+APP2889,41,Female,Chandigarh,High School,Salaried,16,809000,735,3,710000,Approved
+APP2890,28,Male,Chandigarh,High School,Salaried,6,709000,595,2,740000,Rejected
+APP2891,50,Female,Mumbai,Graduate,Salaried,25,935000,736,1,1100000,Approved
+APP2892,39,Male,Bengaluru,Post Graduate,Self-Employed,15,1655000,736,1,1700000,Approved
+APP2893,54,Female,Mumbai,Post Graduate,Salaried,32,1194000,662,0,1590000,Rejected
+APP2894,51,Female,Bengaluru,Graduate,Salaried,26,489000,711,1,1030000,Approved
+APP2895,58,Male,Bengaluru,Graduate,Self-Employed,35,984000,714,1,630000,Rejected
+APP2896,49,Male,Mumbai,Graduate,Self-Employed,24,525000,669,1,520000,Rejected
+APP2897,25,Male,Delhi,High School,Business,2,184000,663,0,110000,Rejected
+APP2898,43,Female,Pune,High School,Salaried,20,277000,658,0,570000,Approved
+APP2899,37,Male,Pune,Graduate,Salaried,15,1298000,682,3,960000,Rejected
+APP2900,53,Male,Hyderabad,Graduate,Self-Employed,31,590000,619,2,900000,Rejected
+APP2901,27,Male,Delhi,Post Graduate,Salaried,3,488000,696,0,1090000,Rejected
+APP2902,39,Male,Delhi,High School,Self-Employed,14,310000,609,2,350000,Rejected
+APP2903,54,Female,Bengaluru,Post Graduate,Salaried,31,965000,703,2,710000,Approved
+APP2904,45,Female,Jaipur,Graduate,Salaried,20,523000,693,0,540000,Rejected
+APP2905,22,Female,Bengaluru,Graduate,Salaried,0,315000,636,2,750000,Rejected
+APP2906,53,Female,Delhi,Post Graduate,Self-Employed,28,527000,749,0,360000,Approved
+APP2907,35,Female,Bengaluru,High School,Salaried,10,211000,813,0,470000,Approved
+APP2908,48,Male,Jaipur,PhD,Salaried,25,742000,777,0,550000,Approved
+APP2909,47,Female,Jaipur,PhD,Salaried,25,1123000,617,1,930000,Approved
+APP2910,46,Female,Jaipur,PhD,Salaried,23,2195000,774,1,4490000,Approved
+APP2911,37,Female,Mumbai,High School,Salaried,12,592000,711,1,1050000,Rejected
+APP2912,37,Female,Mumbai,Graduate,Salaried,13,1026000,695,0,1170000,Approved
+APP2913,25,Female,Jaipur,Post Graduate,Salaried,1,575000,663,2,1090000,Rejected
+APP2914,43,Male,Pune,Post Graduate,Salaried,18,665000,698,0,530000,Approved
+APP2915,32,Female,Jaipur,Graduate,Salaried,7,255000,781,0,580000,Approved
+APP2916,36,Male,Mumbai,High School,Salaried,14,406000,730,1,670000,Approved
+APP2917,27,Male,Mumbai,Post Graduate,Salaried,2,205000,673,0,490000,Approved
+APP2918,50,Male,Delhi,Graduate,Salaried,27,598000,658,2,1010000,Rejected
+APP2919,57,Male,Jaipur,High School,Business,32,1158000,673,1,1900000,Approved
+APP2920,36,Male,Jaipur,High School,Business,14,464000,733,2,1030000,Rejected
+APP2921,37,Male,Mumbai,Graduate,Salaried,15,813000,809,0,1350000,Approved
+APP2922,39,Male,Jaipur,Graduate,Salaried,17,465000,635,0,310000,Approved
+APP2923,23,Female,Mumbai,Post Graduate,Salaried,0,268000,698,0,460000,Rejected
+APP2924,51,Female,Mumbai,Post Graduate,Salaried,29,725000,675,0,790000,Rejected
+APP2925,56,Female,Bengaluru,High School,Salaried,32,516000,653,0,920000,Rejected
+APP2926,41,Female,Delhi,PhD,Salaried,16,1333000,722,2,3330000,Approved
+APP2927,23,Male,Mumbai,Post Graduate,Salaried,0,1023000,731,1,1760000,Rejected
+APP2928,34,Male,Mumbai,PhD,Salaried,10,536000,614,2,1160000,Rejected
+APP2929,27,Male,Mumbai,Post Graduate,Self-Employed,4,439000,636,0,530000,Rejected
+APP2930,54,Male,Bengaluru,Graduate,Salaried,31,696000,769,0,360000,Approved
+APP2931,53,Female,Delhi,Graduate,Business,30,628000,717,0,370000,Approved
+APP2932,36,Male,Pune,Post Graduate,Self-Employed,13,376000,729,2,200000,Approved
+APP2933,36,Female,Delhi,Graduate,Salaried,14,527000,668,0,490000,Rejected
+APP2934,54,Female,Mumbai,Graduate,Self-Employed,31,853000,675,1,890000,Rejected
+APP2935,24,Male,Bengaluru,Post Graduate,Business,1,555000,725,1,630000,Approved
+APP2936,52,Female,Delhi,Post Graduate,Salaried,27,520000,668,0,940000,Rejected
+APP2937,59,Male,Mumbai,Post Graduate,Salaried,35,960000,632,3,1920000,Rejected
+APP2938,38,Male,Bengaluru,Graduate,Salaried,15,259000,698,3,530000,Rejected
+APP2939,51,Male,Bengaluru,Graduate,Salaried,28,996000,752,0,2000000,Approved
+APP2940,49,Male,Jaipur,Post Graduate,Salaried,27,560000,637,0,1240000,Approved
+APP2941,56,Male,Pune,Graduate,Salaried,33,692000,761,1,1340000,Approved
+APP2942,22,Male,Delhi,Graduate,Self-Employed,0,312000,740,1,440000,Approved
+APP2943,49,Female,Jaipur,Post Graduate,Salaried,24,625000,647,1,830000,Rejected
+APP2944,36,Male,Bengaluru,Post Graduate,Salaried,11,388000,698,1,260000,Approved
+APP2945,55,Male,Pune,Post Graduate,Business,30,444000,695,3,230000,Approved
+APP2946,55,Female,Delhi,High School,Salaried,33,1240000,736,1,2750000,Rejected
+APP2947,32,Male,Bengaluru,High School,Salaried,8,396000,738,0,320000,Approved
+APP2948,44,Female,Pune,Post Graduate,Business,19,787000,621,1,1750000,Rejected
+APP2949,40,Female,Pune,PhD,Salaried,18,1997000,618,0,2590000,Rejected
+APP2950,43,Female,Jaipur,Graduate,Salaried,21,570000,759,3,350000,Rejected
+APP2951,54,Male,Delhi,Graduate,Salaried,29,883000,705,1,1910000,Approved
+APP2952,47,Male,Jaipur,High School,Self-Employed,24,513000,723,0,990000,Approved
+APP2953,51,Male,Bengaluru,Graduate,Salaried,26,1066000,718,2,2660000,Approved
+APP2954,48,Male,Bengaluru,Post Graduate,Salaried,23,945000,789,0,1500000,Approved
+APP2955,31,Male,Jaipur,Graduate,Salaried,8,506000,626,2,1190000,Rejected
+APP2956,44,Male,Mumbai,Post Graduate,Salaried,19,639000,763,1,970000,Approved
+APP2957,36,Female,Jaipur,Post Graduate,Business,12,679000,649,1,690000,Rejected
+APP2958,37,Male,Jaipur,High School,Self-Employed,15,665000,741,1,870000,Rejected
+APP2959,25,Female,Jaipur,Post Graduate,Business,1,208000,778,2,380000,Rejected
+APP2960,28,Female,Mumbai,Graduate,Salaried,4,388000,616,2,880000,Rejected
+APP2961,34,Male,Bengaluru,High School,Salaried,10,317000,722,1,680000,Approved
+APP2962,32,Male,Delhi,Graduate,Salaried,8,396000,681,0,940000,Approved
+APP2963,46,Male,Pune,Graduate,Salaried,23,282000,681,1,440000,Approved
+APP2964,32,Male,Jaipur,Post Graduate,Salaried,9,762000,700,0,1080000,Approved
+APP2965,30,Female,Delhi,Post Graduate,Salaried,8,397000,636,0,620000,Rejected
+APP2966,38,Male,Pune,High School,Salaried,13,365000,641,1,860000,Rejected
+APP2967,43,Male,Pune,High School,Salaried,18,365000,737,0,450000,Rejected
+APP2968,60,Male,Delhi,PhD,Business,36,658000,748,0,410000,Approved
+APP2969,41,Female,Jaipur,Graduate,Salaried,18,465000,664,0,600000,Approved
+APP2970,35,Male,Bengaluru,Graduate,Self-Employed,13,239000,612,0,430000,Rejected
+APP2971,33,Male,Mumbai,Graduate,Salaried,8,306000,835,0,660000,Approved
+APP2972,38,Female,Delhi,Post Graduate,Salaried,15,572000,763,1,1360000,Approved
+APP2973,58,Male,Pune,Graduate,Business,33,772000,719,0,1450000,Rejected
+APP2974,35,Female,Mumbai,Graduate,Salaried,11,488000,637,0,1040000,Rejected
+APP2975,30,Male,Bengaluru,Graduate,Salaried,8,423000,663,0,900000,Approved
+APP2976,44,Male,Delhi,Post Graduate,Salaried,20,1704000,712,1,3610000,Approved
+APP2977,51,Male,Bengaluru,Graduate,Salaried,29,844000,641,0,1430000,Approved
+APP2978,58,Female,Mumbai,High School,Salaried,34,389000,793,0,930000,Approved
+APP2979,32,Female,Jaipur,Graduate,Self-Employed,10,365000,706,2,830000,Rejected
+APP2980,56,Female,Bengaluru,Post Graduate,Self-Employed,32,725000,721,0,370000,Approved
+APP2981,55,Male,Pune,Graduate,Salaried,31,690000,637,2,510000,Rejected
+APP2982,36,Male,Mumbai,Graduate,Salaried,14,400000,644,0,990000,Rejected
+APP2983,34,Male,Delhi,High School,Salaried,11,272000,651,0,500000,Rejected
+APP2984,31,Male,Jaipur,Graduate,Self-Employed,9,883000,714,1,690000,Rejected
+APP2985,33,Male,Jaipur,Post Graduate,Salaried,8,566000,682,0,1310000,Rejected
+APP2986,56,Male,Bengaluru,High School,Salaried,34,555000,681,3,380000,Rejected
+APP2987,33,Female,Jaipur,Graduate,Salaried,10,422000,717,0,660000,Approved
+APP2988,40,Female,Pune,Graduate,Salaried,16,488000,711,2,620000,Approved
+APP2989,58,Female,Bengaluru,High School,Self-Employed,35,1133000,786,1,1220000,Approved
+APP2990,48,Female,Mumbai,Graduate,Business,25,786000,686,1,770000,Rejected
+APP2991,26,Male,Mumbai,Graduate,Salaried,3,627000,638,0,420000,Rejected
+APP2992,23,Male,Bengaluru,High School,Self-Employed,0,86000,697,2,110000,Rejected
+APP2993,29,Male,Delhi,PhD,Salaried,5,740000,785,1,520000,Approved
+APP2994,55,Male,Mumbai,High School,Business,30,889000,665,0,1550000,Rejected
+APP2995,30,Male,Bengaluru,Graduate,Salaried,5,921000,701,0,1050000,Approved
+APP2996,33,Female,Delhi,Graduate,Salaried,11,483000,677,0,980000,Rejected
+APP2997,42,Male,Mumbai,Graduate,Salaried,17,274000,722,2,650000,Rejected
+APP2998,40,Male,Mumbai,High School,Salaried,17,553000,713,3,1260000,Rejected
+APP2999,24,Male,Bengaluru,Post Graduate,Salaried,1,376000,650,0,740000,Rejected
+APP3000,28,Female,Jaipur,Graduate,Business,5,204000,684,1,420000,Approved
